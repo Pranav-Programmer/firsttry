@@ -1,7 +1,7 @@
 # Codex Evidence Pack — FirstTry (1-Month Build Challenge)
 
 **Project:** FirstTry — Zero-Risk Digital App Simulator for Indian Seniors  
-**Repository:** `<Add your public GitHub URL>`  
+**Repository:** https://github.com/Pranav-Programmer/firsttry<br>
 **Live URL:** `<Add your Vercel URL>`  
 **Timeline:** `<Start Date>` to `<End Date>`
 
@@ -11,8 +11,8 @@
 
 | Stage | Status | Key Artifacts & Commits |
 | :--- | :---: | :--- |
-| **1. Understand** | 🟡 In Progress | `PRD.md`, senior user pain points & scope boundaries |
-| **2. Plan** | ⚪ Pending | Milestone plan, `AGENTS.md` v1.0, initial repo setup |
+| **1. Understand** | Complete | `PRD.md`, senior user pain points & scope boundaries |
+| **2. Plan** | Complete | PRD §7 milestone plan, `AGENTS.md`, repo skills and Next.js scaffold |
 | **3. Architect** | ⚪ Pending | Next.js App Router layout, Zod lesson schema, Zustand state machine |
 | **4. Build** | ⚪ Pending | Simulator Engine, Voice Hook, PhonePe, SBI, Blinkit, WhatsApp modules |
 | **5. Test** | ⚪ Pending | Vitest unit/schema tests + Playwright E2E flows |
@@ -38,14 +38,14 @@ To avoid wasting high reasoning on trivial boilerplate—and to reserve deep rea
 
 | Date | Stage | Task Description | Model Used | Reasoning Effort | Why This Model / Effort? | Commit / PR |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `YYYY-MM-DD` | 1. Understand | Drafted `PRD.md` and scoped 4 MVP modules | `<model>` | Low / Med | Clear problem framing and structured spec | `<commit>` |
-| `YYYY-MM-DD` | 2. Plan | Created Day-1 `AGENTS.md` and Evidence Pack | `<model>` | Low | Straightforward repo contract setup | `<commit>` |
-| `YYYY-MM-DD` | 3. Architect | Designed Zod lesson schema & Zustand state machine | `<model>` | High | Core engine contract; prevents rework across 4 modules | `<commit>` |
-| `YYYY-MM-DD` | 4. Build | Built `SpotlightOverlay` & `useVoiceAssistant` | `<model>` | Medium | Interactive browser APIs + SSR safety | `<commit>` |
+| 2026-12-22 | 1. Understand | Reviewed and committed the supplied PRD, agent guidelines and evidence template. Added and validated both repo skills. | Codex (GPT-6) | Unreported | Captured senior accessibility and lesson constraints before implementation. | [5daef41](https://github.com/Pranav-Programmer/firsttry/commit/5daef410bb974c010cbfb733f0df80b83d1defb6) |
+| 2026-12-22 | 2. Plan | Published the repository and scaffolded Next.js, strict TypeScript, scoped Tailwind palettes and accessibility linting. | Codex (GPT-6) | Unreported | Established checks and a neutral hub for the four planned modules. | Pending commit |
+
+The session did not expose a reasoning-effort setting. The levels in section 2 describe intended usage.
 
 ---
 
 ## 4. Evolution of `AGENTS.md`
 Document key moments where Codex hit an issue and you updated `AGENTS.md` to prevent it from happening again:
 * **v1.0:** Initial setup with Next.js, Tailwind, and senior accessibility rules.
-* **v1.1 (Example):** *(Add note when you update `AGENTS.md`—e.g., "Added strict rule for `data-target-id` after Playwright selector mismatch.")*
+* **v1.1:** Linked both repo skills so contributors can find the design and pre-commit requirements.
