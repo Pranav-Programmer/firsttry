@@ -1,9 +1,16 @@
+import { Paperclip, Images, Send, UserRound, Users, Sunset, Ban, Camera } from "lucide-react";
+import { Messaging, FamilyPhoto } from "./Messaging";
 import { Groceries } from "./Groceries";
 import { Banking } from "./Banking";
 import type { ButtonHTMLAttributes, ReactNode } from "react";
 import type { Lesson, ModuleId } from "@/lib/lessonSchema";
 import { useKeypad } from "@/hooks/useKeypad";
 import { PhonePe } from "./PhonePe";
+
+const icons: Partial<Record<string, typeof Paperclip>> = {
+  attach: Paperclip, gallery: Images, send: Send, "family-chat": UserRound,
+  "other-family-chat": Users, "other-photo": Sunset, spam: Ban, "other-gallery": Camera,
+};
 
 type Props = {
   module: ModuleId;
@@ -24,9 +31,12 @@ export function AppScreen({ module, step, hi, tap, buttonProps }: Props) {
   const pad = useKeypad(expected, () => tap(""));
   const actions = step.choices.map(({ id, label }) => {
     const props = buttonProps(id);
+    const Icon = icons[id];
     return (
-      <button key={id} {...props} className={props.className + " w-full gap-2"}
+      <button key={id} {...props} className={props.className + " w-full gap-2" + (id === "photo" ? " flex-col" : "")}
         onClick={() => tap(!expected || pad.ready ? id : "")}>
+        {Icon && <Icon aria-hidden className="shrink-0" />}
+        {id === "photo" && <FamilyPhoto hi={hi} />}
         {label[hi ? "hi" : "en"]}
       </button>
     );
@@ -62,5 +72,6 @@ export function AppScreen({ module, step, hi, tap, buttonProps }: Props) {
   if (module === "phonepe") return <PhonePe {...props} />;
   if (module === "sbi") return <Banking {...props} />;
   if (module === "blinkit") return <Groceries {...props} />;
+  if (module === "whatsapp") return <Messaging {...props} />;
   return actions;
 }

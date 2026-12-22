@@ -4,8 +4,8 @@
     "module": "whatsapp",
     "mode": "guided",
     "title": {
-      "en": "Share a photo",
-      "hi": "फ़ोटो भेजें"
+      "en": "Send a photo and block spam",
+      "hi": "फ़ोटो भेजें और स्पैम ब्लॉक करें"
     },
     "steps": [
       {
@@ -16,23 +16,215 @@
         },
         "targetElementId": "family-chat",
         "instruction": {
-          "en": "Open Rohan’s chat to share a photo.",
-          "hi": "फ़ोटो भेजने के लिए रोहन की चैट खोलें।"
+          "en": "Open your son Rohan’s chat.",
+          "hi": "अपने बेटे रोहन की चैट खोलें।"
         },
         "hint": {
-          "en": "Tap Rohan in the chat list.",
-          "hi": "सूची में रोहन दबाएँ।"
+          "en": "Tap Rohan.",
+          "hi": "रोहन दबाएँ।"
         },
         "choices": [
+          {
+            "id": "family-chat",
+            "label": {
+              "en": "Rohan · Family",
+              "hi": "रोहन · परिवार"
+            }
+          },
           {
             "id": "other-family-chat",
             "label": {
               "en": "Neighbours",
               "hi": "पड़ोसी"
             }
+          }
+        ]
+      },
+      {
+        "stepId": "attach",
+        "screen": {
+          "en": "Rohan",
+          "hi": "रोहन"
+        },
+        "targetElementId": "attach",
+        "instruction": {
+          "en": "Attach a photo.",
+          "hi": "फ़ोटो जोड़ें।"
+        },
+        "hint": {
+          "en": "Tap Attach below the message.",
+          "hi": "संदेश के नीचे अटैच दबाएँ।"
+        },
+        "choices": [
+          {
+            "id": "attach",
+            "label": {
+              "en": "Attach",
+              "hi": "अटैच"
+            }
           },
           {
-            "id": "family-chat",
+            "id": "other-attach",
+            "label": {
+              "en": "Call",
+              "hi": "कॉल"
+            }
+          }
+        ]
+      },
+      {
+        "stepId": "gallery",
+        "screen": {
+          "en": "Share with Rohan",
+          "hi": "रोहन के साथ साझा करें"
+        },
+        "targetElementId": "gallery",
+        "instruction": {
+          "en": "Open the sample gallery.",
+          "hi": "नमूना गैलरी खोलें।"
+        },
+        "hint": {
+          "en": "Tap Gallery.",
+          "hi": "गैलरी दबाएँ।"
+        },
+        "choices": [
+          {
+            "id": "gallery",
+            "label": {
+              "en": "Gallery",
+              "hi": "गैलरी"
+            }
+          },
+          {
+            "id": "other-gallery",
+            "label": {
+              "en": "Camera",
+              "hi": "कैमरा"
+            }
+          }
+        ]
+      },
+      {
+        "stepId": "photo",
+        "screen": {
+          "en": "Recent photos",
+          "hi": "हाल की फ़ोटो"
+        },
+        "targetElementId": "photo",
+        "instruction": {
+          "en": "Choose the family photo.",
+          "hi": "परिवार की फ़ोटो चुनें।"
+        },
+        "hint": {
+          "en": "Tap Family photo.",
+          "hi": "परिवार की फ़ोटो दबाएँ।"
+        },
+        "choices": [
+          {
+            "id": "photo",
+            "label": {
+              "en": "Family photo",
+              "hi": "परिवार की फ़ोटो"
+            }
+          },
+          {
+            "id": "other-photo",
+            "label": {
+              "en": "Sunset",
+              "hi": "सूर्यास्त"
+            }
+          }
+        ]
+      },
+      {
+        "stepId": "send",
+        "screen": {
+          "en": "Send to Rohan",
+          "hi": "रोहन को भेजें"
+        },
+        "targetElementId": "send",
+        "instruction": {
+          "en": "Check Rohan’s name and send the photo.",
+          "hi": "रोहन का नाम जाँचकर फ़ोटो भेजें।"
+        },
+        "hint": {
+          "en": "Tap Send photo.",
+          "hi": "फ़ोटो भेजें दबाएँ।"
+        },
+        "choices": [
+          {
+            "id": "send",
+            "label": {
+              "en": "Send photo",
+              "hi": "फ़ोटो भेजें"
+            }
+          },
+          {
+            "id": "other-send",
+            "label": {
+              "en": "Edit",
+              "hi": "बदलें"
+            }
+          }
+        ]
+      },
+      {
+        "stepId": "inbox",
+        "screen": {
+          "en": "Rohan",
+          "hi": "रोहन"
+        },
+        "targetElementId": "inbox",
+        "instruction": {
+          "en": "Photo sent in practice. Go back to Chats.",
+          "hi": "अभ्यास में फ़ोटो भेजी गई। चैट सूची पर लौटें।"
+        },
+        "hint": {
+          "en": "Tap Back to chats.",
+          "hi": "चैट पर वापस दबाएँ।"
+        },
+        "choices": [
+          {
+            "id": "inbox",
+            "label": {
+              "en": "Back to chats",
+              "hi": "चैट पर वापस"
+            }
+          },
+          {
+            "id": "other-inbox",
+            "label": {
+              "en": "Call",
+              "hi": "कॉल"
+            }
+          }
+        ]
+      },
+      {
+        "stepId": "unknown",
+        "screen": {
+          "en": "Chats",
+          "hi": "चैट"
+        },
+        "targetElementId": "unknown",
+        "instruction": {
+          "en": "Check the unknown sender without opening links.",
+          "hi": "बिना लिंक खोले अनजान संदेश देखें।"
+        },
+        "hint": {
+          "en": "Tap Unknown number.",
+          "hi": "अनजान नंबर दबाएँ।"
+        },
+        "choices": [
+          {
+            "id": "unknown",
+            "label": {
+              "en": "Unknown number",
+              "hi": "अनजान नंबर"
+            }
+          },
+          {
+            "id": "other-unknown",
             "label": {
               "en": "Rohan",
               "hi": "रोहन"
@@ -41,41 +233,83 @@
         ]
       },
       {
-        "stepId": "send-photo",
+        "stepId": "spam",
         "screen": {
-          "en": "Rohan · Family photo selected",
-          "hi": "रोहन · परिवार की फ़ोटो चुनी गई"
+          "en": "Unknown number",
+          "hi": "अनजान नंबर"
         },
-        "targetElementId": "send-photo",
+        "targetElementId": "spam",
         "instruction": {
-          "en": "Send the selected family photo to Rohan.",
-          "hi": "चुनी गई फ़ोटो रोहन को भेजें।"
+          "en": "Handle this suspicious prize message safely.",
+          "hi": "इनाम वाले संदिग्ध संदेश से सुरक्षित रहें।"
         },
         "hint": {
-          "en": "Tap Send photo.",
-          "hi": "फ़ोटो भेजें दबाएँ।"
+          "en": "Block and report the sender.",
+          "hi": "नंबर ब्लॉक और रिपोर्ट करें।"
         },
         "choices": [
           {
-            "id": "send-photo",
+            "id": "other-spam",
             "label": {
-              "en": "Send photo",
-              "hi": "फ़ोटो भेजें"
+              "en": "Claim prize",
+              "hi": "इनाम लें"
             }
           },
           {
-            "id": "other-send-photo",
+            "id": "spam",
             "label": {
-              "en": "Choose another",
-              "hi": "दूसरी चुनें"
+              "en": "Block and report",
+              "hi": "ब्लॉक और रिपोर्ट करें"
+            }
+          }
+        ],
+        "scamAlert": {
+          "warning": {
+            "en": "Prize links can be scams. Block and report the sender.",
+            "hi": "इनाम का लिंक धोखा हो सकता है। ब्लॉक और रिपोर्ट करें।"
+          },
+          "success": {
+            "en": "You spotted a scam.",
+            "hi": "आपने धोखा पहचान लिया।"
+          }
+        }
+      },
+      {
+        "stepId": "report",
+        "screen": {
+          "en": "Block this sender?",
+          "hi": "नंबर ब्लॉक करें?"
+        },
+        "targetElementId": "report",
+        "instruction": {
+          "en": "Confirm the block and report.",
+          "hi": "ब्लॉक और रिपोर्ट की पुष्टि करें।"
+        },
+        "hint": {
+          "en": "Tap Confirm.",
+          "hi": "पुष्टि करें दबाएँ।"
+        },
+        "choices": [
+          {
+            "id": "other-report",
+            "label": {
+              "en": "Cancel",
+              "hi": "रद्द करें"
+            }
+          },
+          {
+            "id": "report",
+            "label": {
+              "en": "Confirm",
+              "hi": "पुष्टि करें"
             }
           }
         ]
       }
     ],
     "completion": {
-      "en": "You practiced sharing a photo with Rohan. No message was sent.",
-      "hi": "आपने रोहन को फ़ोटो भेजना सीखा। कोई संदेश नहीं भेजा गया।"
+      "en": "Photo shared with Rohan. Spam blocked and reported. Nothing left this simulator.",
+      "hi": "रोहन को फ़ोटो भेजी और स्पैम ब्लॉक व रिपोर्ट किया। सब कुछ केवल अभ्यास था।"
     }
   },
   {
