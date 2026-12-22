@@ -4,11 +4,11 @@
 
 **1-Month Build Challenge** · Recorded work on 22–23 December 2026 (IST)
 
-FirstTry helps older adults practice payments, banking, grocery orders and messaging in English and Hindi. The eight lessons use 31 steps and local sample data. The [public demo](../README.md#live-demo) is pending deployment.
+FirstTry helps older adults practice payments, banking, grocery orders and messaging in English and Hindi. The eight lessons use 31 steps and local sample data. [Open the live demo on Vercel](https://firsttry-kappa.vercel.app).
 
 ## 1. Lifecycle and reasoning effort
 
-This table follows the eight stages in [PRD section 7](../PRD.md). The testing and hardening request called its work “Stages 6 and 7”. That work covers Test and Review below. The production build is verified locally. Hosting and physical-device checks remain outstanding.
+This table follows the eight stages in [PRD section 7](../PRD.md). The testing and hardening request called its work “Stages 6 and 7”. That work covers Test and Review below. The later production deployment and mobile browser verification are recorded under Deploy. Physical-device testing remains outstanding.
 
 | Stage | Outcome and evidence | Model | Reasoning effort | Why the work needed that level |
 | --- | --- | --- | --- | --- |
@@ -18,7 +18,7 @@ This table follows the eight stages in [PRD section 7](../PRD.md). The testing a
 | 4. Build | Connected the hub and [shared controls](../src/components/ui) to four [simulators](../src/components/modules). | Codex GPT-6.3 Astra | High for shared UI, Medium for modules | Design reusable focus, voice and navigation behavior, then implement individual lessons within that structure. |
 | 5. Test | Passed [19 unit and schema tests](../tests/unit) and [38 browser tests](../tests/e2e). | Codex GPT-6.3 Astra | High | Exercise timing, unsafe choices, keyboard navigation and bilingual layouts across modules. |
 | 6. Review | Fixed contrast, accessible names, focus and keypad feedback. Added [automated audit checks](../tests/e2e/accessibility.ts). | Codex GPT-6.3 Astra | High | Separate user-facing defects from measurement and selector errors. |
-| 7. Deploy | Pending. No public URL or deployment commit. | None | N/A | The requested deliverable is a demo placeholder. |
+| 7. Deploy | Published [FirstTry](https://firsttry-kappa.vercel.app) on Vercel from revision `67d4ab7`. | Codex GPT-6.3 Astra | High | Verify the public production alias and distinguish live mobile browser results from local checks. |
 | 8. Automate | Added [GitHub Actions](../.github/workflows/ci.yml), local setup instructions and this evidence index. | Codex GPT-6.3 Astra | High | Align production checks across Windows and Linux, verify the hosted workflow and reconcile the commit record. |
 
 The recorded model identifier was `gpt-6.3-astra`. Model and effort settings come from the Codex session metadata matched to the work and commit times. They replace the earlier “Unreported” entries. The last column describes the engineering needs of each task. No recorded work session used Low effort.
@@ -42,8 +42,24 @@ Each short hash links to its full revision. Dates use the Git commit timezone.
 | 2026-12-23 | [`49b9693`](https://github.com/Pranav-Programmer/firsttry/commit/49b9693628a1d52fe1ca3c6a7b498ffe314cf113) | test(stages-6-7): validate lessons and harden bilingual simulator accessibility |
 | 2026-12-23 | [`1d6e43e`](https://github.com/Pranav-Programmer/firsttry/commit/1d6e43e821e07fcc4974bd4bd462b3c73428d416) | docs(evidence): record stages 6 and 7 tests and accessibility review |
 | 2026-12-23 | [`f6851de`](https://github.com/Pranav-Programmer/firsttry/commit/f6851de6ecff999c66b082adfc701ea9b0db3845) | chore(stage-8): add GitHub Actions CI, README, and final evidence pack · [CI run](https://github.com/Pranav-Programmer/firsttry/actions/runs/51141028874) |
+| 2026-12-23 | [`67d4ab7`](https://github.com/Pranav-Programmer/firsttry/commit/67d4ab73d6ccf0a86b9198c68675db644ff1ea70) | Linked the Stage 8 CI run. This was the source revision deployed to Vercel. |
 
 ## 3. Verification record
+
+### Vercel production verification · 23 December 2026
+
+The Vercel CLI published revision `67d4ab7` to [firsttry-kappa.vercel.app](https://firsttry-kappa.vercel.app). Vercel reported deployment `dpl_2rYrVg1JpR7VFLy6LuHtNgSPYtHX` as ready. The hub and all four direct links returned HTTP 200 without sign-in or redirects. Each module displayed the practice disclaimer.
+
+| Live module | Journey verified in English and Hindi | Safety challenge |
+| --- | --- | --- |
+| [PhonePe](https://firsttry-kappa.vercel.app/practice/phonepe) | Scan, ₹150 payment and dummy PIN | Declined the ₹5,000 collect request |
+| [YONO SBI](https://firsttry-kappa.vercel.app/practice/sbi) | Dummy MPIN, balance, mini-statement and sign-out | Refused to share the OTP |
+| [Blinkit](https://firsttry-kappa.vercel.app/practice/blinkit) | Search, basket, address and cash on delivery | Avoided the delivery fee link |
+| [WhatsApp](https://firsttry-kappa.vercel.app/practice/whatsapp) | Photo sharing and spam reporting | Blocked a fake prize message |
+
+**19 of 19 mobile tests passed** against the public alias. A temporary Playwright configuration set the base URL to production and disabled the local server. Chromium emulated touch at 390×844. The 16 journey cases covered Guided, Practice and Safety Challenge. Three additional cases checked hints, caption fallback and mocked speech controls.
+
+The deployment used the CLI. Vercel could not connect the GitHub repository for automatic deployments. GitHub Actions continues to run verification on pushes and pull requests.
 
 ### Automated checks
 
@@ -63,7 +79,7 @@ Each short hash links to its full revision. Dates use the Git commit timezone.
 | PIN symbols gave little spoken feedback. An extra digit could produce an empty hint. | Announce counts, keep only the matched digit count and ignore extra digits on a complete keypad. |
 | A radio button’s inner size excluded its border. The route announcer also matched keypad alerts. | Measure the full 48×48 CSS pixel target and scope alert assertions to the main lesson area. |
 
-The audit also checks visible text at 18px or larger, horizontal overflow, the persistent practice disclaimer and axe accessibility rules. Automated checks cover browser semantics and simulated voice controls. Live screen readers, device pronunciation, physical phones and production hosting still require verification.
+The audit also checks visible text at 18px or larger, horizontal overflow, the persistent practice disclaimer and axe accessibility rules. Automated checks cover browser semantics and simulated voice controls. Live screen readers, device pronunciation and physical phones still require verification.
 
 ## 4. Engineering decisions
 

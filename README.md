@@ -1,6 +1,6 @@
 # FirstTry
 
-[![CI](https://github.com/Pranav-Programmer/firsttry/actions/workflows/ci.yml/badge.svg)](https://github.com/Pranav-Programmer/firsttry/actions/workflows/ci.yml) · [Live demo (pending)](#live-demo) · [Contributor guide](AGENTS.md) · [Codex evidence pack](evidence/CODEX_EVIDENCE_PACK.md)
+[![CI](https://github.com/Pranav-Programmer/firsttry/actions/workflows/ci.yml/badge.svg)](https://github.com/Pranav-Programmer/firsttry/actions/workflows/ci.yml) · [Live demo](https://firsttry-kappa.vercel.app) · [Contributor guide](AGENTS.md) · [Codex evidence pack](evidence/CODEX_EVIDENCE_PACK.md)
 
 FirstTry helps older adults in India practice everyday phone tasks in English or Hindi. Start without an account, follow spoken instructions and captions, and try again at your own pace.
 
@@ -17,7 +17,9 @@ FirstTry helps older adults in India practice everyday phone tasks in English or
 
 ## Live demo
 
-Public URL pending deployment. To try FirstTry now, run it locally.
+[Open FirstTry](https://firsttry-kappa.vercel.app) on your phone or computer. Choose **Guided** to start with spoken instructions and captions, or open a simulator directly.
+
+[PhonePe](https://firsttry-kappa.vercel.app/practice/phonepe) · [YONO SBI](https://firsttry-kappa.vercel.app/practice/sbi) · [Blinkit](https://firsttry-kappa.vercel.app/practice/blinkit) · [WhatsApp](https://firsttry-kappa.vercel.app/practice/whatsapp)
 
 ## Run locally
 
