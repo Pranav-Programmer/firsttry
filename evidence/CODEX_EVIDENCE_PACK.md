@@ -14,8 +14,8 @@
 | **1. Understand** | Complete | `PRD.md`, senior user pain points & scope boundaries |
 | **2. Plan** | Complete | PRD §7 milestone plan, `AGENTS.md`, repo skills and Next.js scaffold |
 | **3. Architect** | Complete | Strict Zod schema, Zustand sessions, local preferences and bilingual speech |
-| **4. Build** | Core complete | Hub, reusable controls and short lessons for all four apps. Full PRD workflows remain in progress. |
-| **5. Test** | In progress | Unit tests and mobile and desktop browser checks for the introductory lessons |
+| **4. Build** | Requested flows complete | Four educational simulators, bilingual lesson data and safety challenges |
+| **5. Test** | In progress | Unit tests and mobile and desktop browser checks for the four module flows |
 | **6. Review** | ⚪ Pending | Codex PR reviews, accessibility & touch-target audit, refactors |
 | **7. Deploy** | ⚪ Pending | Vercel production deployment + mobile PWA verification |
 | **8. Automate** | ⚪ Pending | GitHub Actions CI (lint/typecheck/test/E2E) + JSON lesson validator |
@@ -42,13 +42,17 @@ To avoid wasting high reasoning on trivial boilerplate—and to reserve deep rea
 | 2026-12-22 | 2. Plan | Published the repository and scaffolded Next.js, strict TypeScript, scoped Tailwind palettes and accessibility linting. | Codex (GPT-6) | Unreported | Established checks and a neutral hub for the four planned modules. | [9749f20](https://github.com/Pranav-Programmer/firsttry/commit/9749f209f6ca0aae322570007cdba7a99b8bce6d) |
 | 2026-12-22 | 3. Architect | Built the schema, session store, voice hook and eight bilingual lessons. | Codex (GPT-6) | Unreported | Share validation and transitions across apps and modes. | [53583a5](https://github.com/Pranav-Programmer/firsttry/commit/53583a5eb7b02438cce885950c8169ed204d486a) |
 | 2026-12-22 | 4. Build | Connected the hub, mobile shell, spotlight, voice controls and primary button to four practice routes. | Codex (GPT-6) | Unreported | Check accessibility and speech fallback in working examples. | [feat(stage-4): build the accessible home hub and simulator controls](https://github.com/Pranav-Programmer/firsttry/commits/main/src/components/ui/MobileShell.tsx) |
+| 2026-12-22 | 4. Build | PhonePe · QR scan, ₹150, dummy PIN, receipt and ₹5,000 scam | Codex (GPT-6) | Unreported | The keypad tracks matching digits only. The collect request never opens a PIN prompt. | [6a072c1](https://github.com/Pranav-Programmer/firsttry/commit/6a072c17a9758d69c7d666baefc4a62c7dab00af) |
+| 2026-12-22 | 4. Build | YONO SBI · MPIN, balance, mini-statement, sign-out and KYC alert | Codex (GPT-6) | Unreported | Fictional transactions and a simulated caller let learners rehearse checking activity without disclosing an OTP. | [c7cbc68](https://github.com/Pranav-Programmer/firsttry/commit/c7cbc6886129e830cd2123710e6253ee88a70dfd) |
+| 2026-12-23 | 4. Build | Blinkit · local search, basket, address check and cash payment | Codex (GPT-6) | Unreported | A fixed ₹70 total and a sample address let learners verify the order without entering personal details. | [9a0112a](https://github.com/Pranav-Programmer/firsttry/commit/9a0112ab330916f82da2d4acc8e932338168f59e) |
+| 2026-12-23 | 4. Build | WhatsApp · family chat, sample photo and spam reporting | Codex (GPT-6) | Unreported | A bundled illustration replaces personal media. The unknown sender and report stay local. | [f01ff1a](https://github.com/Pranav-Programmer/firsttry/commit/f01ff1aab9408c86ec37bf782ac0b2db3fcbab1a) |
 
 ### Core architecture verification
 
 * Typecheck, ESLint, lesson validation and production build passed. All 11 Vitest tests passed.
 * All 14 Playwright checks passed in Chrome at 360×740 and 1280×900. After building, run `npm run test:e2e` with Playwright Chromium installed or set `PLAYWRIGHT_CHANNEL=chrome` for local Chrome.
 * Checked guided completion, scam warnings, progress, 48px targets, hints after two misses or 12 idle seconds, and Hindi captions with speech disabled. A mock verified the 0.85 speech rate, language switch, repeat and mute. Device pronunciation was not evaluated.
-* Each module currently has a two-step introduction shared by Guided and Practice modes and a one-step Safety Challenge. The examples use local choices and collect no personal data.
+* The expanded lessons share Guided and Practice modes. Each module also has a Safety Challenge. All four passed typecheck and lint before their respective pushes. The full browser run covered guided completion and challenge decisions in English at both viewport sizes. Hindi checks covered voice controls and captions on PhonePe.
 
 The session did not expose a reasoning-effort setting. The levels in section 2 describe intended usage.
 
