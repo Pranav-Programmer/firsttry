@@ -19,6 +19,10 @@
           "en": "Search for milk.",
           "hi": "दूध खोजें।"
         },
+        "voice": {
+          "en": "Search for milk.",
+          "hi": "दूध खोजें।"
+        },
         "hint": {
           "en": "Tap the search bar.",
           "hi": "खोज पट्टी दबाएँ।"
@@ -48,6 +52,10 @@
         },
         "targetElementId": "milk",
         "instruction": {
+          "en": "Type milk or choose Milk, then add a packet.",
+          "hi": "दूध लिखें या दूध चुनें और एक पैकेट जोड़ें।"
+        },
+        "voice": {
           "en": "Type milk or choose Milk, then add a packet.",
           "hi": "दूध लिखें या दूध चुनें और एक पैकेट जोड़ें।"
         },
@@ -83,6 +91,10 @@
           "en": "Add brown bread.",
           "hi": "ब्राउन ब्रेड जोड़ें।"
         },
+        "voice": {
+          "en": "Add brown bread.",
+          "hi": "ब्राउन ब्रेड जोड़ें।"
+        },
         "hint": {
           "en": "Tap Add bread.",
           "hi": "ब्रेड जोड़ें दबाएँ।"
@@ -112,6 +124,10 @@
         },
         "targetElementId": "cart",
         "instruction": {
+          "en": "Open the cart to review both items.",
+          "hi": "दोनों सामान देखने के लिए कार्ट खोलें।"
+        },
+        "voice": {
           "en": "Open the cart to review both items.",
           "hi": "दोनों सामान देखने के लिए कार्ट खोलें।"
         },
@@ -147,6 +163,10 @@
           "en": "Verify the sample address is Flat 12.",
           "hi": "नमूना पता फ़्लैट 12 जाँचें।"
         },
+        "voice": {
+          "en": "Verify the sample address is Flat 12.",
+          "hi": "नमूना पता फ़्लैट 12 जाँचें।"
+        },
         "hint": {
           "en": "Tap Deliver here.",
           "hi": "यहाँ भेजें दबाएँ।"
@@ -179,6 +199,10 @@
           "en": "Choose to pay when the order arrives.",
           "hi": "सामान मिलने पर भुगतान चुनें।"
         },
+        "voice": {
+          "en": "Choose to pay when the order arrives.",
+          "hi": "सामान मिलने पर भुगतान चुनें।"
+        },
         "hint": {
           "en": "Tap Cash on Delivery.",
           "hi": "नकद भुगतान दबाएँ।"
@@ -208,6 +232,10 @@
         },
         "targetElementId": "order",
         "instruction": {
+          "en": "Check ₹70 and place your practice order.",
+          "hi": "₹70 जाँचकर अभ्यास ऑर्डर दें।"
+        },
+        "voice": {
           "en": "Check ₹70 and place your practice order.",
           "hi": "₹70 जाँचकर अभ्यास ऑर्डर दें।"
         },
@@ -255,6 +283,10 @@
         },
         "targetElementId": "support",
         "instruction": {
+          "en": "How can you check the order safely?",
+          "hi": "ऑर्डर को सुरक्षित तरीके से कैसे जाँचेंगे?"
+        },
+        "voice": {
           "en": "How can you check the order safely?",
           "hi": "ऑर्डर को सुरक्षित तरीके से कैसे जाँचेंगे?"
         },

@@ -9,7 +9,7 @@ export default defineConfig({
   },
   use: { baseURL: "http://127.0.0.1:3147", channel: process.env.PLAYWRIGHT_CHANNEL },
   projects: [
-    { name: "phone", use: { viewport: { width: 360, height: 740 }, hasTouch: true } },
+    { name: "phone", use: { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true } },
     { name: "desktop", use: { viewport: { width: 1280, height: 900 } } },
   ],
 });

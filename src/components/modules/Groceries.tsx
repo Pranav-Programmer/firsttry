@@ -11,12 +11,12 @@ function MilkSearch({ hi, actions }: Pick<ScreenProps, "hi" | "actions">) {
     <>
       <label className="flex items-center gap-2 rounded-xl border px-2">
         <Search aria-hidden />
-        <input type="search" aria-label={hi ? "खोजें" : "Search"} placeholder={milk}
-          className="w-full" value={query} onChange={e => change(e.target.value)} />
+        <input type="search" aria-label={hi ? "किराना खोजें" : "Search groceries"} aria-describedby="instruction" placeholder={milk}
+          className="w-full placeholder:text-secondary" value={query} onChange={e => change(e.target.value)} />
       </label>
       {found ? (
         <>
-          <p className="flex items-center gap-4">
+          <p aria-live="polite" className="flex items-center gap-4">
             <Milk size={48} aria-hidden /> Amul Taaza · 500 ml · ₹30
           </p>
           {actions}

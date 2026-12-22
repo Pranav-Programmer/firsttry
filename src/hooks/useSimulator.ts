@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo } from "react";
 import { useStore } from "zustand";
-import { createSimulator } from "@/lib/simulator";
+import { createSimulator } from "../lib/simulator";
 import type { Lesson, Mode } from "@/lib/lessonSchema";
 
 export function useSimulator(lesson: Lesson, mode: Mode = lesson.mode) {
@@ -19,7 +19,7 @@ export function useSimulator(lesson: Lesson, mode: Mode = lesson.mode) {
 
   const warning = wrongTaps > 0 && step.scamAlert?.warning;
   const prompt = completed ? step.scamAlert?.success ?? lesson.completion
-    : warning || (showHint ? step.hint : step.voice ?? step.instruction);
+    : warning || (showHint ? step.hint : step.voice);
 
   return {
     ...state,

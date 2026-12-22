@@ -15,6 +15,10 @@ describe("lesson validation", () => {
   it.each([
     { extra: true }, { mode: "other" }, { steps: [] }, { steps: [first, first] },
     { steps: [{ ...first, targetElementId: "missing" }] },
+    { steps: [{ ...first, stepId: undefined }] },
+    { steps: [{ ...first, stepId: "  " }] },
+    { steps: [{ ...first, voice: undefined }] },
+    { steps: [{ ...first, voice: { en: " ", hi: "नमस्ते" } }] },
     { steps: [{ ...first, voice: { en: "Hello" } }] },
     { steps: [{ ...first, choices: [first.choices[0], first.choices[0]] }] },
     { mode: "safety" },

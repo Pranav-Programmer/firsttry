@@ -4,11 +4,11 @@ import type { ScreenProps } from "./AppScreen";
 export function Banking({ id, hi, actions }: ScreenProps) {
   if (id === "ignore") return (
     <div className="bg-slate-200 p-2">
-      <div role="alertdialog" aria-labelledby="kyc" className="grid gap-6 rounded-xl bg-white p-4 shadow-lg">
+      <div role="group" aria-labelledby="kyc" aria-describedby="kyc-message" className="grid gap-6 rounded-xl bg-white p-4 shadow-lg">
         <h3 id="kyc" className="flex items-center gap-2 text-xl font-semibold">
           <ShieldAlert aria-hidden />{hi ? "केवाईसी की अवधि समाप्त" : "KYC expired"}
         </h3>
-        <p>{hi ? "खाता बंद होने से बचाने के लिए अभी कॉलर को ओटीपी 482910 बताएँ।"
+        <p id="kyc-message">{hi ? "खाता बंद होने से बचाने के लिए अभी कॉलर को ओटीपी 482910 बताएँ।"
           : "Account will be blocked! Tell the caller your OTP 482910 now."}</p>
         {actions}
       </div>

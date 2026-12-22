@@ -1,14 +1,12 @@
-import { z } from "zod";
 import phonepe from "../data/lessons/phonepe.json";
 import sbi from "../data/lessons/sbi.json";
 import blinkit from "../data/lessons/blinkit.json";
 import whatsapp from "../data/lessons/whatsapp.json";
-import { lessonSchema, type ModuleId } from "./schemas/lesson";
+import { lessonFileSchema, type ModuleId } from "./schemas/lesson";
 
 function readLessons(module: ModuleId, data: unknown) {
-  const [intro, challenge] = z.tuple([lessonSchema, lessonSchema]).parse(data);
-  if (intro.module !== module || challenge.module !== module ||
-      intro.mode !== "guided" || challenge.mode !== "safety") {
+  const [intro, challenge] = lessonFileSchema.parse(data);
+  if (intro.module !== module) {
     throw new Error(`Expected an introduction and safety challenge for ${module}`);
   }
   return { intro, challenge };

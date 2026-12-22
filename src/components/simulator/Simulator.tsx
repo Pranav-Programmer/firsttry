@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { Languages } from "lucide-react";
 import { usePreferences } from "@/hooks/usePreferences";
 import { modeSchema, type Lesson, type Mode } from "@/lib/lessonSchema";
@@ -23,10 +23,14 @@ export function Simulator({ intro, challenge }: { intro: Lesson; challenge: Less
   const { language, toggleLanguage } = usePreferences();
   const [mode, select] = useState<Mode>("guided");
   const [started, start] = useState(false);
+  const modeHeading = useRef<HTMLHeadingElement>(null);
   const hi = language === "hi";
   if (started) {
     return <Session lesson={mode === "safety" ? challenge : intro} mode={mode}
-      label={labels[mode][language]} onExit={() => start(false)} />;
+      label={labels[mode][language]} onExit={() => {
+        start(false);
+        requestAnimationFrame(() => modeHeading.current?.focus());
+      }} />;
   }
   return (
     <MobileShell module={intro.module} language={language} controls={
@@ -34,7 +38,7 @@ export function Simulator({ intro, challenge }: { intro: Lesson; challenge: Less
         <Languages aria-hidden />{hi ? "English" : "हिन्दी"}
       </button>
     }>
-      <h2 className="mb-6 text-2xl font-semibold">{intro.title[language]}</h2>
+      <h2 ref={modeHeading} tabIndex={-1} className="mb-6 text-2xl font-semibold">{intro.title[language]}</h2>
       <fieldset>
         <legend>{hi ? "कैसे सीखना चाहेंगे?" : "How would you like to learn?"}</legend>
         {modeSchema.options.map(value => (

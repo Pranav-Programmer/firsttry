@@ -40,13 +40,17 @@ evidence/                 # 1-Month Build Challenge Codex Evidence Pack
 5. **Zero External Network Dependencies in Lessons:** All simulated QR codes, balances, products, and chat messages must be 100% local/mocked. Never make real payment or bank API calls.
 6. **Graceful Voice Fallback:** `window.speechSynthesis` must safely handle SSR (`typeof window !== 'undefined'`) and browsers without Hindi voices without throwing errors.
 
+7. **Lesson validation:** Each step needs a unique `stepId` within the lesson and explicit, nonblank `voice.en` and `voice.hi`. Keep captions and spoken prompts aligned. Validate the whole directory, including files outside the registry.
+8. **Browser checks:** Include empty search placeholders, populated results, keypad errors, hints, warnings, muted controls and completion states. Check 7:1 text contrast, 18px type and 48px bounding boxes. Hide redundant artwork inside named buttons from assistive technology. Announce PIN progress as counts only.
+9. **Keyboard navigation:** Move focus to the new heading after step or mode changes. Use Tab and Enter to test reachability. Scope lesson alert assertions to `main` because Next.js also renders a route announcer.
+
 ## 5. Standard Commands
 Always run the relevant checks before finishing a task:
 * **Dev server:** `npm run dev`
 * **Typecheck:** `npm run typecheck` (or `npx tsc --noEmit`)
 * **Lint:** `npm run lint`
 * **Unit & Schema Tests:** `npm run test`
-* **E2E Tests:** `npm run test:e2e`
+* **E2E Tests:** Install Chromium once with `npx playwright install chromium`. Run `npm run build && npm run test:e2e` for the current production build at 390×844 and 1280×900.
 * **Lesson JSON Validator:** `npm run validate:lessons`
 * **Production Build:** `npm run build`
 
@@ -58,6 +62,8 @@ Always run the relevant checks before finishing a task:
 ## 7. Changelog of Agent Rules
 * **v1.0 (Day 1):** Initial contract established for Next.js, Tailwind, Zod lesson schemas, and senior accessibility standards.
 * **v1.2:** Define lesson types and validation in `src/lib/lessonSchema.ts`. Import the shared schema through `src/lib/schemas/lesson.ts` when loading JSON. Each module file pairs a guided lesson (also used for practice) with a safety challenge.
+
+* **v1.3:** Added explicit bilingual voice requirements and browser audit rules for focus, contrast, alerts and keypad privacy.
 
 ## Repo Skills
 

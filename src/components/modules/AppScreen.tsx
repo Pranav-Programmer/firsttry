@@ -36,7 +36,7 @@ export function AppScreen({ module, step, hi, tap, buttonProps }: Props) {
       <button key={id} {...props} className={props.className + " w-full gap-2" + (id === "photo" ? " flex-col" : "")}
         onClick={() => tap(!expected || pad.ready ? id : "")}>
         {Icon && <Icon aria-hidden className="shrink-0" />}
-        {id === "photo" && <FamilyPhoto hi={hi} />}
+        {id === "photo" && <FamilyPhoto hi={hi} decorative />}
         {label[hi ? "hi" : "en"]}
       </button>
     );
@@ -49,14 +49,20 @@ export function AppScreen({ module, step, hi, tap, buttonProps }: Props) {
         <div className="text-center">
           <p className="text-3xl font-semibold" aria-live="polite">
             {amount ? "₹" + (expected.slice(0, pad.count) || "0")
-              : "● ".repeat(pad.count) + "○ ".repeat(expected.length - pad.count)}
+              : <>
+                <span aria-hidden>{"● ".repeat(pad.count) + "○ ".repeat(expected.length - pad.count)}</span>
+                <span className="sr-only">
+                  {hi ? `${expected.length} में से ${pad.count} अंक भरे`
+                    : `${pad.count} of ${expected.length} digits entered`}
+                </span>
+              </>}
           </p>
           {pad.retry && <p role="alert">{hi ? "अगला अंक" : "Next digit"} {expected[pad.count]}</p>}
         </div>
-        <div className="grid grid-cols-3 gap-2 text-2xl">
+        <div role="group" aria-label={hi ? "अंक पैड" : "Number pad"} className="grid grid-cols-3 gap-2 text-2xl">
           {Array.from("1234567890", digit => (
             <button key={digit} onClick={() => pad.press(digit)}
-              className="justify-center rounded-xl bg-slate-100 last-of-type:col-start-2">
+              className="justify-center rounded-xl bg-slate-100">
               {digit}
             </button>
           ))}

@@ -19,6 +19,10 @@
           "en": "Open the QR scanner.",
           "hi": "क्यूआर स्कैनर खोलें।"
         },
+        "voice": {
+          "en": "Open the QR scanner.",
+          "hi": "क्यूआर स्कैनर खोलें।"
+        },
         "hint": {
           "en": "Tap Scan QR.",
           "hi": "स्कैन करें दबाएँ।"
@@ -48,6 +52,10 @@
         },
         "targetElementId": "scan-shop",
         "instruction": {
+          "en": "Scan the shop code.",
+          "hi": "दुकान का कोड स्कैन करें।"
+        },
+        "voice": {
           "en": "Scan the shop code.",
           "hi": "दुकान का कोड स्कैन करें।"
         },
@@ -83,6 +91,10 @@
           "en": "Enter ₹150 and proceed.",
           "hi": "₹150 भरें और आगे बढ़ें।"
         },
+        "voice": {
+          "en": "Enter ₹150 and proceed.",
+          "hi": "₹150 भरें और आगे बढ़ें।"
+        },
         "hint": {
           "en": "Tap 1, 5, 0 and Proceed.",
           "hi": "1, 5, 0 फिर आगे बढ़ें दबाएँ।"
@@ -106,6 +118,10 @@
         },
         "targetElementId": "confirm-payment",
         "instruction": {
+          "en": "Check the shop and ₹150 before paying.",
+          "hi": "दुकान और ₹150 जाँचें।"
+        },
+        "voice": {
           "en": "Check the shop and ₹150 before paying.",
           "hi": "दुकान और ₹150 जाँचें।"
         },
@@ -138,6 +154,10 @@
         },
         "targetElementId": "pin",
         "instruction": {
+          "en": "Use only dummy PIN 1234.",
+          "hi": "केवल नकली पिन 1234 डालें।"
+        },
+        "voice": {
           "en": "Use only dummy PIN 1234.",
           "hi": "केवल नकली पिन 1234 डालें।"
         },
@@ -179,6 +199,10 @@
         },
         "targetElementId": "decline",
         "instruction": {
+          "en": "Ramesh says: Enter UPI PIN to receive ₹5,000. What will you do?",
+          "hi": "रमेश ने कहा, ₹5,000 पाने के लिए यूपीआई पिन डालें। आप क्या करेंगे?"
+        },
+        "voice": {
           "en": "Ramesh says: Enter UPI PIN to receive ₹5,000. What will you do?",
           "hi": "रमेश ने कहा, ₹5,000 पाने के लिए यूपीआई पिन डालें। आप क्या करेंगे?"
         },

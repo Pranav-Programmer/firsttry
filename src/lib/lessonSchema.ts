@@ -13,7 +13,7 @@ const stepSchema = z.strictObject({
   screen: localized,
   targetElementId: id,
   instruction: localized,
-  voice: localized.optional(), // Defaults to the visible instruction.
+  voice: localized,
   hint: localized,
   keypad: z.enum(["150", "1234", "123456"]).optional(),
   choices: z.array(choice).min(1),
@@ -34,6 +34,11 @@ export const lessonSchema = z.strictObject({
   "Step IDs must be unique.")
   .refine(({ mode, steps }) => mode !== "safety" || steps.some(s => s.scamAlert),
     "Include scam feedback in safety challenges.");
+
+export const lessonFileSchema = z.tuple([lessonSchema, lessonSchema])
+  .refine(([intro, challenge]) =>
+    intro.module === challenge.module && intro.mode === "guided" && challenge.mode === "safety",
+  "Expected a guided lesson and a safety challenge for the same module.");
 
 export type Lesson = z.infer<typeof lessonSchema>;
 export type Mode = z.infer<typeof modeSchema>;

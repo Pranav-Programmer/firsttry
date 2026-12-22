@@ -19,6 +19,10 @@
           "en": "Open your son Rohan’s chat.",
           "hi": "अपने बेटे रोहन की चैट खोलें।"
         },
+        "voice": {
+          "en": "Open your son Rohan’s chat.",
+          "hi": "अपने बेटे रोहन की चैट खोलें।"
+        },
         "hint": {
           "en": "Tap Rohan.",
           "hi": "रोहन दबाएँ।"
@@ -48,6 +52,10 @@
         },
         "targetElementId": "attach",
         "instruction": {
+          "en": "Attach a photo.",
+          "hi": "फ़ोटो जोड़ें।"
+        },
+        "voice": {
           "en": "Attach a photo.",
           "hi": "फ़ोटो जोड़ें।"
         },
@@ -83,6 +91,10 @@
           "en": "Open the sample gallery.",
           "hi": "नमूना गैलरी खोलें।"
         },
+        "voice": {
+          "en": "Open the sample gallery.",
+          "hi": "नमूना गैलरी खोलें।"
+        },
         "hint": {
           "en": "Tap Gallery.",
           "hi": "गैलरी दबाएँ।"
@@ -112,6 +124,10 @@
         },
         "targetElementId": "photo",
         "instruction": {
+          "en": "Choose the family photo.",
+          "hi": "परिवार की फ़ोटो चुनें।"
+        },
+        "voice": {
           "en": "Choose the family photo.",
           "hi": "परिवार की फ़ोटो चुनें।"
         },
@@ -147,6 +163,10 @@
           "en": "Check Rohan’s name and send the photo.",
           "hi": "रोहन का नाम जाँचकर फ़ोटो भेजें।"
         },
+        "voice": {
+          "en": "Check Rohan’s name and send the photo.",
+          "hi": "रोहन का नाम जाँचकर फ़ोटो भेजें।"
+        },
         "hint": {
           "en": "Tap Send photo.",
           "hi": "फ़ोटो भेजें दबाएँ।"
@@ -176,6 +196,10 @@
         },
         "targetElementId": "inbox",
         "instruction": {
+          "en": "Photo sent in practice. Go back to Chats.",
+          "hi": "अभ्यास में फ़ोटो भेजी गई। चैट सूची पर लौटें।"
+        },
+        "voice": {
           "en": "Photo sent in practice. Go back to Chats.",
           "hi": "अभ्यास में फ़ोटो भेजी गई। चैट सूची पर लौटें।"
         },
@@ -211,6 +235,10 @@
           "en": "Check the unknown sender without opening links.",
           "hi": "बिना लिंक खोले अनजान संदेश देखें।"
         },
+        "voice": {
+          "en": "Check the unknown sender without opening links.",
+          "hi": "बिना लिंक खोले अनजान संदेश देखें।"
+        },
         "hint": {
           "en": "Tap Unknown number.",
           "hi": "अनजान नंबर दबाएँ।"
@@ -240,6 +268,10 @@
         },
         "targetElementId": "spam",
         "instruction": {
+          "en": "Handle this suspicious prize message safely.",
+          "hi": "इनाम वाले संदिग्ध संदेश से सुरक्षित रहें।"
+        },
+        "voice": {
           "en": "Handle this suspicious prize message safely.",
           "hi": "इनाम वाले संदिग्ध संदेश से सुरक्षित रहें।"
         },
@@ -282,6 +314,10 @@
         },
         "targetElementId": "report",
         "instruction": {
+          "en": "Confirm the block and report.",
+          "hi": "ब्लॉक और रिपोर्ट की पुष्टि करें।"
+        },
+        "voice": {
           "en": "Confirm the block and report.",
           "hi": "ब्लॉक और रिपोर्ट की पुष्टि करें।"
         },
@@ -329,6 +365,10 @@
         },
         "targetElementId": "block",
         "instruction": {
+          "en": "What will you do with this message?",
+          "hi": "इस संदेश का क्या करेंगे?"
+        },
+        "voice": {
           "en": "What will you do with this message?",
           "hi": "इस संदेश का क्या करेंगे?"
         },

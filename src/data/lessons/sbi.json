@@ -19,6 +19,10 @@
           "en": "Choose MPIN login.",
           "hi": "एमपिन से लॉग इन चुनें।"
         },
+        "voice": {
+          "en": "Choose MPIN login.",
+          "hi": "एमपिन से लॉग इन चुनें।"
+        },
         "hint": {
           "en": "Tap Login using MPIN.",
           "hi": "एमपिन से लॉग इन दबाएँ।"
@@ -51,6 +55,10 @@
           "en": "Use only dummy MPIN 123456.",
           "hi": "केवल नकली एमपिन 123456 डालें।"
         },
+        "voice": {
+          "en": "Use only dummy MPIN 123456.",
+          "hi": "केवल नकली एमपिन 123456 डालें।"
+        },
         "hint": {
           "en": "Enter 1 to 6 and tap Login.",
           "hi": "1 से 6 तक दबाकर लॉग इन करें।"
@@ -74,6 +82,10 @@
         },
         "targetElementId": "accounts",
         "instruction": {
+          "en": "Find your savings account.",
+          "hi": "अपना बचत खाता खोजें।"
+        },
+        "voice": {
           "en": "Find your savings account.",
           "hi": "अपना बचत खाता खोजें।"
         },
@@ -109,6 +121,10 @@
           "en": "Check the available balance privately.",
           "hi": "एकांत में बैलेंस देखें।"
         },
+        "voice": {
+          "en": "Check the available balance privately.",
+          "hi": "एकांत में बैलेंस देखें।"
+        },
         "hint": {
           "en": "Tap View balance.",
           "hi": "बैलेंस देखें दबाएँ।"
@@ -141,6 +157,10 @@
           "en": "Now check recent transactions.",
           "hi": "अब हाल के लेनदेन देखें।"
         },
+        "voice": {
+          "en": "Now check recent transactions.",
+          "hi": "अब हाल के लेनदेन देखें।"
+        },
         "hint": {
           "en": "Tap Mini statement.",
           "hi": "मिनी स्टेटमेंट दबाएँ।"
@@ -170,6 +190,10 @@
         },
         "targetElementId": "logout",
         "instruction": {
+          "en": "Review the pension and bills. Sign out safely.",
+          "hi": "पेंशन और बिल जाँचकर लॉग आउट करें।"
+        },
+        "voice": {
           "en": "Review the pension and bills. Sign out safely.",
           "hi": "पेंशन और बिल जाँचकर लॉग आउट करें।"
         },
@@ -217,6 +241,10 @@
         },
         "targetElementId": "ignore",
         "instruction": {
+          "en": "A caller asks for your OTP to renew KYC. What will you do?",
+          "hi": "कॉलर केवाईसी के लिए ओटीपी माँगता है। आप क्या करेंगे?"
+        },
+        "voice": {
           "en": "A caller asks for your OTP to renew KYC. What will you do?",
           "hi": "कॉलर केवाईसी के लिए ओटीपी माँगता है। आप क्या करेंगे?"
         },

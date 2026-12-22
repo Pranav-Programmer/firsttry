@@ -1,9 +1,9 @@
 import { CheckCheck, ShieldAlert, UserRound } from "lucide-react";
 import type { ScreenProps } from "./AppScreen";
 
-function FamilyPhoto({ hi }: { hi: boolean }) {
+function FamilyPhoto({ hi, decorative = false }: { hi: boolean; decorative?: boolean }) {
   return (
-    <svg role="img" aria-label={hi ? "परिवार का चित्र" : "Sample family portrait"}
+    <svg aria-hidden={decorative} role="img" aria-label={hi ? "परिवार का चित्र" : "Sample family portrait"}
       viewBox="0 0 240 144" className="mx-auto w-full max-w-60 rounded-xl bg-sky-100">
       <circle cx="200" cy="32" r="20" fill="#ffd067" />
       <path d="M0 90 65 30 170 97 240 60V144H0Z" fill="#80af94" />
