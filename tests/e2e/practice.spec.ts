@@ -21,6 +21,13 @@ for (const [id, { intro, challenge }] of Object.entries(lessons)) {
       await expect(target).toHaveAttribute("data-target-id", step.targetElementId);
       await expect(page.locator("[data-spotlight]")).toHaveAttribute("data-spotlight", step.targetElementId);
       await checkLayout(page);
+      if (step.keypad) {
+        await target.click();
+        await expect(target).toBeVisible();
+        for (const digit of step.keypad) {
+          await page.getByRole("button", { name: digit, exact: true }).click();
+        }
+      }
       await target.click();
     }
     await expect(page.getByRole("status")).toHaveText(intro.completion.en);
@@ -50,7 +57,7 @@ test("practice reveals the target on two misses or twelve idle seconds", async (
   await page.getByTestId("scan-qr").click();
   await expect(page.locator("[data-spotlight]")).toHaveCount(0);
   await page.clock.fastForward(12000);
-  await expect(page.locator("[data-spotlight]")).toHaveAttribute("data-spotlight", "confirm-payment");
+  await expect(page.locator("[data-spotlight]")).toHaveAttribute("data-spotlight", "scan-shop");
 });
 
 test("Hindi captions and mute survive missing speech support", async ({ page }) => {

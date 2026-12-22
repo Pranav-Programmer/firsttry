@@ -1,3 +1,4 @@
+import { AppScreen } from "../modules/AppScreen";
 import { CheckCircle2 } from "lucide-react";
 import { useEffect, useRef } from "react";
 import { usePreferences } from "@/hooks/usePreferences";
@@ -23,7 +24,8 @@ export function Session({ lesson, mode, label, onExit }: Props) {
   const target = spotlight ? step.targetElementId : undefined;
 
   useEffect(() => {
-    heading.current?.focus();
+    heading.current?.parentElement?.scrollTo(0, 0);
+    heading.current?.focus({ preventScroll: true });
     if (completed) finish(lesson.module);
   }, [stepIndex, completed, finish, lesson.module]);
 
@@ -39,17 +41,21 @@ export function Session({ lesson, mode, label, onExit }: Props) {
       </h2>
       {completed ? (
         <div className="grid gap-6">
+          {lesson.module === "phonepe" && mode !== "safety" && (
+            <div className="border-y border-dashed py-4 text-center">
+              <p className="text-3xl font-semibold">₹150</p>
+              Sharma Kirana Store · UPI<br />{hi ? "अभ्यास रसीद" : "Practice receipt"} #FT150
+            </div>
+          )}
           <p role="status">{voice.caption}</p>
           <PrimaryButton onClick={restart}>{hi ? "दोबारा करें" : "Try again"}</PrimaryButton>
         </div>
       ) : (
         <SpotlightOverlay caption={voice.caption} alert={alert} targetId={target}>
-          {buttonProps => step.choices.map(({ id, label }) => (
-            <button key={id} onClick={() => tap(id)} {...buttonProps(id)}>
-
-              {label[lang]}
-            </button>
-          ))}
+          {buttonProps => (
+            <AppScreen key={step.stepId} module={lesson.module} step={step}
+              hi={hi} tap={tap} buttonProps={buttonProps} />
+          )}
         </SpotlightOverlay>
       )}
       <button onClick={onExit} className="mt-6 w-full justify-center underline underline-offset-4">

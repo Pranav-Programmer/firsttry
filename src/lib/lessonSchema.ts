@@ -15,7 +15,8 @@ const stepSchema = z.strictObject({
   instruction: localized,
   voice: localized.optional(), // Defaults to the visible instruction.
   hint: localized,
-  choices: z.array(choice).min(2),
+  keypad: z.enum(["150", "1234", "123456"]).optional(),
+  choices: z.array(choice).min(1),
   scamAlert: z.strictObject({ warning: localized, success: localized }).optional(),
 }).refine(({ choices, targetElementId }) => {
   const ids = new Set(choices.map(({ id }) => id));

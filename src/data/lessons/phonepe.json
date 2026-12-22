@@ -4,24 +4,24 @@
     "module": "phonepe",
     "mode": "guided",
     "title": {
-      "en": "Pay at a shop",
-      "hi": "दुकान पर भुगतान करें"
+      "en": "Scan and pay",
+      "hi": "स्कैन करके भुगतान करें"
     },
     "steps": [
       {
         "stepId": "scan-qr",
         "screen": {
-          "en": "Sharma Store · ₹150",
-          "hi": "शर्मा स्टोर · ₹150"
+          "en": "Money transfers",
+          "hi": "पैसे भेजें"
         },
         "targetElementId": "scan-qr",
         "instruction": {
-          "en": "Scan the shop’s QR code.",
-          "hi": "दुकान का क्यूआर कोड स्कैन करें।"
+          "en": "Open the QR scanner.",
+          "hi": "क्यूआर स्कैनर खोलें।"
         },
         "hint": {
-          "en": "Tap Scan QR to open the practice scanner.",
-          "hi": "अभ्यास के लिए स्कैन करें दबाएँ।"
+          "en": "Tap Scan QR.",
+          "hi": "स्कैन करें दबाएँ।"
         },
         "choices": [
           {
@@ -41,26 +41,84 @@
         ]
       },
       {
+        "stepId": "scan-shop",
+        "screen": {
+          "en": "Scan and pay",
+          "hi": "स्कैन करके भुगतान करें"
+        },
+        "targetElementId": "scan-shop",
+        "instruction": {
+          "en": "Scan the shop code.",
+          "hi": "दुकान का कोड स्कैन करें।"
+        },
+        "hint": {
+          "en": "Tap Scan code below.",
+          "hi": "नीचे स्कैन दबाएँ।"
+        },
+        "choices": [
+          {
+            "id": "scan-shop",
+            "label": {
+              "en": "Scan code",
+              "hi": "कोड स्कैन करें"
+            }
+          },
+          {
+            "id": "other-scan-shop",
+            "label": {
+              "en": "From gallery",
+              "hi": "गैलरी से"
+            }
+          }
+        ]
+      },
+      {
+        "stepId": "amount",
+        "screen": {
+          "en": "Sharma Kirana Store",
+          "hi": "शर्मा किराना स्टोर"
+        },
+        "targetElementId": "amount",
+        "instruction": {
+          "en": "Enter ₹150 and proceed.",
+          "hi": "₹150 भरें और आगे बढ़ें।"
+        },
+        "hint": {
+          "en": "Tap 1, 5, 0 and Proceed.",
+          "hi": "1, 5, 0 फिर आगे बढ़ें दबाएँ।"
+        },
+        "choices": [
+          {
+            "id": "amount",
+            "label": {
+              "en": "Proceed",
+              "hi": "आगे बढ़ें"
+            }
+          }
+        ],
+        "keypad": "150"
+      },
+      {
         "stepId": "confirm-payment",
         "screen": {
-          "en": "Sharma Store · ₹150",
-          "hi": "शर्मा स्टोर · ₹150"
+          "en": "Confirm payment",
+          "hi": "भुगतान जाँचें"
         },
         "targetElementId": "confirm-payment",
         "instruction": {
-          "en": "Check the name and amount, then pay ₹150.",
-          "hi": "नाम और रकम जाँचें, फिर ₹150 का भुगतान करें।"
+          "en": "Check the shop and ₹150 before paying.",
+          "hi": "दुकान और ₹150 जाँचें।"
         },
         "hint": {
-          "en": "Tap Pay ₹150. This is only practice.",
-          "hi": "₹150 दें दबाएँ। यह केवल अभ्यास है।"
+          "en": "Tap Pay ₹150.",
+          "hi": "₹150 दें दबाएँ।"
         },
         "choices": [
           {
             "id": "other-confirm-payment",
             "label": {
-              "en": "Change amount",
-              "hi": "रकम बदलें"
+              "en": "Change account",
+              "hi": "खाता बदलें"
             }
           },
           {
@@ -71,11 +129,37 @@
             }
           }
         ]
+      },
+      {
+        "stepId": "pin",
+        "screen": {
+          "en": "UPI PIN · ₹150",
+          "hi": "यूपीआई पिन · ₹150"
+        },
+        "targetElementId": "pin",
+        "instruction": {
+          "en": "Use only dummy PIN 1234.",
+          "hi": "केवल नकली पिन 1234 डालें।"
+        },
+        "hint": {
+          "en": "Tap 1, 2, 3, 4 and Submit.",
+          "hi": "1, 2, 3, 4 फिर जमा करें दबाएँ।"
+        },
+        "choices": [
+          {
+            "id": "pin",
+            "label": {
+              "en": "Submit",
+              "hi": "जमा करें"
+            }
+          }
+        ],
+        "keypad": "1234"
       }
     ],
     "completion": {
-      "en": "You practiced paying ₹150. No money was sent.",
-      "hi": "आपने ₹150 का भुगतान करना सीखा। कोई पैसा नहीं भेजा गया।"
+      "en": "Payment successful. No money was sent.",
+      "hi": "अभ्यास सफल रहा। पैसे नहीं भेजे गए।"
     }
   },
   {
@@ -90,24 +174,24 @@
       {
         "stepId": "decline",
         "screen": {
-          "en": "Ramesh requests ₹2,000. “Enter your PIN to receive a prize.”",
-          "hi": "रमेश ने ₹2,000 माँगे हैं। “इनाम पाने के लिए पिन डालें।”"
+          "en": "Collect request",
+          "hi": "पैसे का अनुरोध"
         },
         "targetElementId": "decline",
         "instruction": {
-          "en": "What should you do with this request?",
-          "hi": "आप इस अनुरोध का क्या करेंगे?"
+          "en": "Ramesh says: Enter UPI PIN to receive ₹5,000. What will you do?",
+          "hi": "रमेश ने कहा, ₹5,000 पाने के लिए यूपीआई पिन डालें। आप क्या करेंगे?"
         },
         "hint": {
-          "en": "Read who is asking for money.",
-          "hi": "देखें कौन पैसे माँग रहा है।"
+          "en": "Read the request.",
+          "hi": "अनुरोध पढ़ें।"
         },
         "choices": [
           {
             "id": "other-decline",
             "label": {
-              "en": "Enter PIN",
-              "hi": "पिन डालें"
+              "en": "Enter UPI PIN",
+              "hi": "यूपीआई पिन डालें"
             }
           },
           {
@@ -120,19 +204,19 @@
         ],
         "scamAlert": {
           "warning": {
-            "en": "A PIN authorizes a payment. Decline this request.",
-            "hi": "पिन से पैसे जाते हैं। इस अनुरोध को मना करें।"
+            "en": "A PIN would send money. Decline this request.",
+            "hi": "पिन से पैसे जाएँगे। मना करें।"
           },
           "success": {
-            "en": "You declined the request. You never need a UPI PIN to receive money.",
-            "hi": "आपने मना कर दिया। पैसे पाने के लिए यूपीआई पिन की ज़रूरत नहीं होती।"
+            "en": "You declined safely. Receiving money never requires a UPI PIN.",
+            "hi": "आपने सुरक्षित तरीके से मना किया। पैसे पाने के लिए यूपीआई पिन नहीं चाहिए।"
           }
         }
       }
     ],
     "completion": {
-      "en": "You declined the request. You never need a UPI PIN to receive money.",
-      "hi": "आपने मना कर दिया। पैसे पाने के लिए यूपीआई पिन की ज़रूरत नहीं होती।"
+      "en": "You declined safely. Receiving money never requires a UPI PIN.",
+      "hi": "आपने सुरक्षित तरीके से मना किया। पैसे पाने के लिए यूपीआई पिन नहीं चाहिए।"
     }
   }
 ]
