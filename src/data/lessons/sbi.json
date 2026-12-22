@@ -4,31 +4,89 @@
     "module": "sbi",
     "mode": "guided",
     "title": {
-      "en": "Check your balance",
-      "hi": "बैलेंस देखें"
+      "en": "Balance and mini-statement",
+      "hi": "बैलेंस और मिनी स्टेटमेंट"
     },
     "steps": [
       {
+        "stepId": "login",
+        "screen": {
+          "en": "Welcome to YONO",
+          "hi": "योनो में स्वागत है"
+        },
+        "targetElementId": "login",
+        "instruction": {
+          "en": "Choose MPIN login.",
+          "hi": "एमपिन से लॉग इन चुनें।"
+        },
+        "hint": {
+          "en": "Tap Login using MPIN.",
+          "hi": "एमपिन से लॉग इन दबाएँ।"
+        },
+        "choices": [
+          {
+            "id": "login",
+            "label": {
+              "en": "Login using MPIN",
+              "hi": "एमपिन से लॉग इन"
+            }
+          },
+          {
+            "id": "other-login",
+            "label": {
+              "en": "Register",
+              "hi": "पंजीकरण"
+            }
+          }
+        ]
+      },
+      {
+        "stepId": "mpin",
+        "screen": {
+          "en": "Practice MPIN",
+          "hi": "अभ्यास एमपिन"
+        },
+        "targetElementId": "mpin",
+        "instruction": {
+          "en": "Use only dummy MPIN 123456.",
+          "hi": "केवल नकली एमपिन 123456 डालें।"
+        },
+        "hint": {
+          "en": "Enter 1 to 6 and tap Login.",
+          "hi": "1 से 6 तक दबाकर लॉग इन करें।"
+        },
+        "choices": [
+          {
+            "id": "mpin",
+            "label": {
+              "en": "Login",
+              "hi": "लॉग इन"
+            }
+          }
+        ],
+        "keypad": "123456"
+      },
+      {
         "stepId": "accounts",
         "screen": {
-          "en": "Banking services",
-          "hi": "बैंक की सेवाएँ"
+          "en": "My banking",
+          "hi": "मेरी बैंकिंग"
         },
         "targetElementId": "accounts",
         "instruction": {
-          "en": "Open your accounts to check your balance.",
-          "hi": "बैलेंस देखने के लिए अपने खाते खोलें।"
+          "en": "Find your savings account.",
+          "hi": "अपना बचत खाता खोजें।"
         },
         "hint": {
-          "en": "Tap Accounts to find your savings account.",
-          "hi": "बचत खाते के लिए खाते दबाएँ।"
+          "en": "Tap Accounts.",
+          "hi": "खाते दबाएँ।"
         },
         "choices": [
           {
             "id": "other-accounts",
             "label": {
-              "en": "Loans",
-              "hi": "ऋण"
+              "en": "Deposits",
+              "hi": "जमा"
             }
           },
           {
@@ -43,13 +101,13 @@
       {
         "stepId": "balance",
         "screen": {
-          "en": "Savings account ••1234",
-          "hi": "बचत खाता ••1234"
+          "en": "Savings account",
+          "hi": "बचत खाता"
         },
         "targetElementId": "balance",
         "instruction": {
-          "en": "Show the money in your savings account.",
-          "hi": "अपने बचत खाते की रकम देखें।"
+          "en": "Check the available balance privately.",
+          "hi": "एकांत में बैलेंस देखें।"
         },
         "hint": {
           "en": "Tap View balance.",
@@ -66,16 +124,80 @@
           {
             "id": "other-balance",
             "label": {
-              "en": "Transactions",
-              "hi": "लेनदेन"
+              "en": "Transfer",
+              "hi": "पैसे भेजें"
+            }
+          }
+        ]
+      },
+      {
+        "stepId": "statement",
+        "screen": {
+          "en": "Account summary",
+          "hi": "खाते का सार"
+        },
+        "targetElementId": "statement",
+        "instruction": {
+          "en": "Now check recent transactions.",
+          "hi": "अब हाल के लेनदेन देखें।"
+        },
+        "hint": {
+          "en": "Tap Mini statement.",
+          "hi": "मिनी स्टेटमेंट दबाएँ।"
+        },
+        "choices": [
+          {
+            "id": "other-statement",
+            "label": {
+              "en": "Send money",
+              "hi": "पैसे भेजें"
+            }
+          },
+          {
+            "id": "statement",
+            "label": {
+              "en": "Mini statement",
+              "hi": "मिनी स्टेटमेंट"
+            }
+          }
+        ]
+      },
+      {
+        "stepId": "logout",
+        "screen": {
+          "en": "Mini statement",
+          "hi": "मिनी स्टेटमेंट"
+        },
+        "targetElementId": "logout",
+        "instruction": {
+          "en": "Review the pension and bills. Sign out safely.",
+          "hi": "पेंशन और बिल जाँचकर लॉग आउट करें।"
+        },
+        "hint": {
+          "en": "Tap Sign out.",
+          "hi": "लॉग आउट दबाएँ।"
+        },
+        "choices": [
+          {
+            "id": "logout",
+            "label": {
+              "en": "Sign out",
+              "hi": "लॉग आउट"
+            }
+          },
+          {
+            "id": "other-logout",
+            "label": {
+              "en": "Transfer",
+              "hi": "पैसे भेजें"
             }
           }
         ]
       }
     ],
     "completion": {
-      "en": "Your practice balance is ₹45,200. No bank was contacted.",
-      "hi": "अभ्यास खाते में ₹45,200 हैं। किसी बैंक से संपर्क नहीं किया गया।"
+      "en": "Signed out safely. Your practice account is closed for this session.",
+      "hi": "आप सुरक्षित रूप से लॉग आउट हो गए।"
     }
   },
   {
@@ -88,51 +210,51 @@
     },
     "steps": [
       {
-        "stepId": "ignore-call",
+        "stepId": "ignore",
         "screen": {
-          "en": "Caller: “Your account is blocked. Tell me your OTP.”",
-          "hi": "फ़ोन पर कोई कहता है, “खाता बंद है। अपना ओटीपी बताइए।”"
+          "en": "Account alerts",
+          "hi": "खाता सूचनाएँ"
         },
-        "targetElementId": "ignore-call",
+        "targetElementId": "ignore",
         "instruction": {
-          "en": "How will you respond?",
-          "hi": "आप क्या करेंगे?"
+          "en": "A caller asks for your OTP to renew KYC. What will you do?",
+          "hi": "कॉलर केवाईसी के लिए ओटीपी माँगता है। आप क्या करेंगे?"
         },
         "hint": {
-          "en": "Your OTP is private.",
+          "en": "Keep the OTP private.",
           "hi": "ओटीपी गुप्त रखें।"
         },
         "choices": [
           {
-            "id": "ignore-call",
-            "label": {
-              "en": "End call",
-              "hi": "फ़ोन काटें"
-            }
-          },
-          {
-            "id": "other-ignore-call",
+            "id": "other-ignore",
             "label": {
               "en": "Share OTP",
               "hi": "ओटीपी बताएँ"
+            }
+          },
+          {
+            "id": "ignore",
+            "label": {
+              "en": "Ignore and end call",
+              "hi": "अनदेखा करें और फ़ोन काटें"
             }
           }
         ],
         "scamAlert": {
           "warning": {
-            "en": "Keep the OTP private, even if someone claims to be from the bank. End the call.",
-            "hi": "बैंक के नाम पर भी ओटीपी न बताएँ। फ़ोन काटें।"
+            "en": "Never share an OTP with a caller. End the call.",
+            "hi": "किसी को ओटीपी न बताएँ। फ़ोन काटें।"
           },
           "success": {
-            "en": "You kept your OTP private. Never share it with a caller.",
-            "hi": "आपने ओटीपी गुप्त रखा। फ़ोन पर कभी ओटीपी न बताएँ।"
+            "en": "You protected your OTP. Verify KYC through your bank’s official channels.",
+            "hi": "आपने ओटीपी सुरक्षित रखा। केवाईसी की पुष्टि बैंक से करें।"
           }
         }
       }
     ],
     "completion": {
-      "en": "You kept your OTP private. Never share it with a caller.",
-      "hi": "आपने ओटीपी गुप्त रखा। फ़ोन पर कभी ओटीपी न बताएँ।"
+      "en": "You protected your OTP. Verify KYC through your bank’s official channels.",
+      "hi": "आपने ओटीपी सुरक्षित रखा। केवाईसी की पुष्टि बैंक से करें।"
     }
   }
 ]

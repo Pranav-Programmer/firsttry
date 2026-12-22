@@ -1,3 +1,4 @@
+import { Banking } from "./Banking";
 import type { ButtonHTMLAttributes, ReactNode } from "react";
 import type { Lesson, ModuleId } from "@/lib/lessonSchema";
 import { useKeypad } from "@/hooks/useKeypad";
@@ -58,5 +59,6 @@ export function AppScreen({ module, step, hi, tap, buttonProps }: Props) {
   }
   const props = { id: step.stepId, hi, actions };
   if (module === "phonepe") return <PhonePe {...props} />;
+  if (module === "sbi") return <Banking {...props} />;
   return actions;
 }
