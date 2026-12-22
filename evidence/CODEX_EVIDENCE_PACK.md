@@ -39,7 +39,7 @@ To avoid wasting high reasoning on trivial boilerplate—and to reserve deep rea
 | Date | Stage | Task Description | Model Used | Reasoning Effort | Why This Model / Effort? | Commit / PR |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 2026-12-22 | 1. Understand | Reviewed and committed the supplied PRD, agent guidelines and evidence template. Added and validated both repo skills. | Codex (GPT-6) | Unreported | Captured senior accessibility and lesson constraints before implementation. | [5daef41](https://github.com/Pranav-Programmer/firsttry/commit/5daef410bb974c010cbfb733f0df80b83d1defb6) |
-| 2026-12-22 | 2. Plan | Published the repository and scaffolded Next.js, strict TypeScript, scoped Tailwind palettes and accessibility linting. | Codex (GPT-6) | Unreported | Established checks and a neutral hub for the four planned modules. | Pending commit |
+| 2026-12-22 | 2. Plan | Published the repository and scaffolded Next.js, strict TypeScript, scoped Tailwind palettes and accessibility linting. | Codex (GPT-6) | Unreported | Established checks and a neutral hub for the four planned modules. | [9749f20](https://github.com/Pranav-Programmer/firsttry/commit/9749f209f6ca0aae322570007cdba7a99b8bce6d) |
 
 The session did not expose a reasoning-effort setting. The levels in section 2 describe intended usage.
 
