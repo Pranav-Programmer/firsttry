@@ -1,79 +1,74 @@
-# Codex Evidence Pack — FirstTry (1-Month Build Challenge)
+# FirstTry · Codex evidence pack
 
-**Project:** FirstTry — Zero-Risk Digital App Simulator for Indian Seniors  
-**Repository:** https://github.com/Pranav-Programmer/firsttry<br>
-**Live URL:** `<Add your Vercel URL>`  
-**Timeline:** `<Start Date>` to `<End Date>`
+[Repository](https://github.com/Pranav-Programmer/firsttry) · [README](../README.md) · [PRD](../PRD.md) · [AGENTS.md](../AGENTS.md) · [CI runs](https://github.com/Pranav-Programmer/firsttry/actions/workflows/ci.yml)
 
----
+**1-Month Build Challenge** · Recorded work on 22–23 December 2026 (IST)
 
-## 1. Lifecycle Coverage Summary (All 8 Stages)
+FirstTry helps older adults practice payments, banking, grocery orders and messaging in English and Hindi. The eight lessons use 31 steps and local sample data. The [public demo](../README.md#live-demo) is pending deployment.
 
-| Stage | Status | Key Artifacts & Commits |
-| :--- | :---: | :--- |
-| **1. Understand** | Complete | `PRD.md`, senior user pain points & scope boundaries |
-| **2. Plan** | Complete | PRD §7 milestone plan, `AGENTS.md`, repo skills and Next.js scaffold |
-| **3. Architect** | Complete | Strict Zod schema, Zustand sessions, local preferences and bilingual speech |
-| **4. Build** | Requested flows complete | Four educational simulators, bilingual lesson data and safety challenges |
-| **5. Test** | Passed | 19 unit and schema tests, 38 Playwright tests and directory validation |
-| **6. Review** | Automated audit complete | Bilingual UI, keyboard focus, contrast, touch targets and accessible names |
-| **7. Deploy** | ⚪ Pending | Vercel production deployment + mobile PWA verification |
-| **8. Automate** | ⚪ Pending | GitHub Actions CI (lint/typecheck/test/E2E) + JSON lesson validator |
+## 1. Lifecycle and reasoning effort
 
----
+This table follows the eight stages in [PRD section 7](../PRD.md). The testing and hardening request called its work “Stages 6 and 7”. That work covers Test and Review below. The production build is verified locally. Hosting and physical-device checks remain outstanding.
 
-## 2. Model & Reasoning-Effort Discipline Policy
+| Stage | Outcome and evidence | Model | Reasoning effort | Why the work needed that level |
+| --- | --- | --- | --- | --- |
+| 1. Understand | Reviewed the supplied [PRD](../PRD.md), the senior personas and the limits of safe simulation. | Codex GPT-6.3 Astra | Medium | Translate fear of irreversible mistakes into concrete limits on data and transactions. |
+| 2. Plan | Established milestones, [repo skills](../.agents/skills), contribution rules and the Next.js scaffold. | Codex GPT-6.3 Astra | Medium | Reconcile the existing documents, design rules and project setup. |
+| 3. Architect | Built the [Zod schema](../src/lib/lessonSchema.ts), [state machine](../src/lib/simulator.ts) and [hooks](../src/hooks). | Codex GPT-6.3 Astra | High | Coordinate transitions, idle timers, language changes and unavailable device voices. |
+| 4. Build | Connected the hub and [shared controls](../src/components/ui) to four [simulators](../src/components/modules). | Codex GPT-6.3 Astra | High for shared UI, Medium for modules | Design reusable focus, voice and navigation behavior, then implement individual lessons within that structure. |
+| 5. Test | Passed [19 unit and schema tests](../tests/unit) and [38 browser tests](../tests/e2e). | Codex GPT-6.3 Astra | High | Exercise timing, unsafe choices, keyboard navigation and bilingual layouts across modules. |
+| 6. Review | Fixed contrast, accessible names, focus and keypad feedback. Added [automated audit checks](../tests/e2e/accessibility.ts). | Codex GPT-6.3 Astra | High | Separate user-facing defects from measurement and selector errors. |
+| 7. Deploy | Pending. No public URL or deployment commit. | None | N/A | The requested deliverable is a demo placeholder. |
+| 8. Automate | Added [GitHub Actions](../.github/workflows/ci.yml), local setup instructions and this evidence index. | Codex GPT-6.3 Astra | High | Align production checks across Windows and Linux, verify the hosted workflow and reconcile the commit record. |
 
-To avoid wasting high reasoning on trivial boilerplate—and to reserve deep reasoning for architecture, debugging, and security/accessibility reviews—I follow this discipline:
+The recorded model identifier was `gpt-6.3-astra`. Model and effort settings come from the Codex session metadata matched to the work and commit times. They replace the earlier “Unreported” entries. The last column describes the engineering needs of each task. No recorded work session used Low effort.
 
-* **Low Reasoning:** Scaffolding files, Tailwind styling tweaks, JSON copy/translations, simple unit tests, README updates.
-* **Medium Reasoning:** Component implementation (Simulator Engine, PhonePe/SBI/Blinkit/WhatsApp screens), Zustand store logic, Playwright E2E test authoring.
-* **High Reasoning:** System architecture design, complex state-machine edge cases (idle hints + scam-spotter branching), accessibility/code reviews, CI/CD debugging.
+## 2. Commit index
 
----
+Each short hash links to its full revision. Dates use the Git commit timezone.
 
-## 3. Task Execution Log (Update After Every Major Codex Session)
+| Date | Commit | Change |
+| --- | --- | --- |
+| 2026-12-22 | [`5daef41`](https://github.com/Pranav-Programmer/firsttry/commit/5daef410bb974c010cbfb733f0df80b83d1defb6) | chore(stage-1): add PRD, AGENTS.md, evidence pack, and repo skills |
+| 2026-12-22 | [`9749f20`](https://github.com/Pranav-Programmer/firsttry/commit/9749f209f6ca0aae322570007cdba7a99b8bce6d) | feat(stage-2): scaffold Next.js app with design tokens and a11y lint |
+| 2026-12-22 | [`ed90eaf`](https://github.com/Pranav-Programmer/firsttry/commit/ed90eaf78c1e8287a895c4d9e64ba138b8f45b3a) | docs(evidence): link the verified stage 2 scaffold commit |
+| 2026-12-22 | [`53583a5`](https://github.com/Pranav-Programmer/firsttry/commit/53583a5eb7b02438cce885950c8169ed204d486a) | feat(stage-3): validate bilingual lessons and add simulator and voice hooks |
+| 2026-12-22 | [`f0d94aa`](https://github.com/Pranav-Programmer/firsttry/commit/f0d94aade0d810209633d75ab7fdd5315c91e8b2) | feat(stage-4): build the accessible home hub and simulator controls |
+| 2026-12-22 | [`6a072c1`](https://github.com/Pranav-Programmer/firsttry/commit/6a072c17a9758d69c7d666baefc4a62c7dab00af) | feat(phonepe): add UPI payment and scam-spotter lessons |
+| 2026-12-22 | [`c7cbc68`](https://github.com/Pranav-Programmer/firsttry/commit/c7cbc6886129e830cd2123710e6253ee88a70dfd) | feat(sbi): teach balance checks, mini-statements and KYC scam safety |
+| 2026-12-23 | [`9a0112a`](https://github.com/Pranav-Programmer/firsttry/commit/9a0112ab330916f82da2d4acc8e932338168f59e) | feat(blinkit): add grocery search, basket review and cash on delivery |
+| 2026-12-23 | [`f01ff1a`](https://github.com/Pranav-Programmer/firsttry/commit/f01ff1aab9408c86ec37bf782ac0b2db3fcbab1a) | feat(whatsapp): practice family photo sharing and blocking and reporting spam |
+| 2026-12-23 | [`50a0be0`](https://github.com/Pranav-Programmer/firsttry/commit/50a0be0a215e2636eaca36ce4834ef27a8431575) | docs(evidence): record four simulator commits and verification notes |
+| 2026-12-23 | [`49b9693`](https://github.com/Pranav-Programmer/firsttry/commit/49b9693628a1d52fe1ca3c6a7b498ffe314cf113) | test(stages-6-7): validate lessons and harden bilingual simulator accessibility |
+| 2026-12-23 | [`1d6e43e`](https://github.com/Pranav-Programmer/firsttry/commit/1d6e43e821e07fcc4974bd4bd462b3c73428d416) | docs(evidence): record stages 6 and 7 tests and accessibility review |
 
-> **Tip:** Log entries as you build! Link the exact commit hash or PR for verifiable evidence.
+The [Stage 8 workflow history](https://github.com/Pranav-Programmer/firsttry/commits/main/.github/workflows/ci.yml) identifies the automation revision.
 
-| Date | Stage | Task Description | Model Used | Reasoning Effort | Why This Model / Effort? | Commit / PR |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 2026-12-22 | 1. Understand | Reviewed and committed the supplied PRD, agent guidelines and evidence template. Added and validated both repo skills. | Codex (GPT-6) | Unreported | Captured senior accessibility and lesson constraints before implementation. | [5daef41](https://github.com/Pranav-Programmer/firsttry/commit/5daef410bb974c010cbfb733f0df80b83d1defb6) |
-| 2026-12-22 | 2. Plan | Published the repository and scaffolded Next.js, strict TypeScript, scoped Tailwind palettes and accessibility linting. | Codex (GPT-6) | Unreported | Established checks and a neutral hub for the four planned modules. | [9749f20](https://github.com/Pranav-Programmer/firsttry/commit/9749f209f6ca0aae322570007cdba7a99b8bce6d) |
-| 2026-12-22 | 3. Architect | Built the schema, session store, voice hook and eight bilingual lessons. | Codex (GPT-6) | Unreported | Share validation and transitions across apps and modes. | [53583a5](https://github.com/Pranav-Programmer/firsttry/commit/53583a5eb7b02438cce885950c8169ed204d486a) |
-| 2026-12-22 | 4. Build | Connected the hub, mobile shell, spotlight, voice controls and primary button to four practice routes. | Codex (GPT-6) | Unreported | Check accessibility and speech fallback in working examples. | [feat(stage-4): build the accessible home hub and simulator controls](https://github.com/Pranav-Programmer/firsttry/commits/main/src/components/ui/MobileShell.tsx) |
-| 2026-12-22 | 4. Build | PhonePe · QR scan, ₹150, dummy PIN, receipt and ₹5,000 scam | Codex (GPT-6) | Unreported | The keypad tracks matching digits only. The collect request never opens a PIN prompt. | [6a072c1](https://github.com/Pranav-Programmer/firsttry/commit/6a072c17a9758d69c7d666baefc4a62c7dab00af) |
-| 2026-12-22 | 4. Build | YONO SBI · MPIN, balance, mini-statement, sign-out and KYC alert | Codex (GPT-6) | Unreported | Fictional transactions and a simulated caller let learners rehearse checking activity without disclosing an OTP. | [c7cbc68](https://github.com/Pranav-Programmer/firsttry/commit/c7cbc6886129e830cd2123710e6253ee88a70dfd) |
-| 2026-12-23 | 4. Build | Blinkit · local search, basket, address check and cash payment | Codex (GPT-6) | Unreported | A fixed ₹70 total and a sample address let learners verify the order without entering personal details. | [9a0112a](https://github.com/Pranav-Programmer/firsttry/commit/9a0112ab330916f82da2d4acc8e932338168f59e) |
-| 2026-12-23 | 4. Build | WhatsApp · family chat, sample photo and spam reporting | Codex (GPT-6) | Unreported | A bundled illustration replaces personal media. The unknown sender and report stay local. | [f01ff1a](https://github.com/Pranav-Programmer/firsttry/commit/f01ff1aab9408c86ec37bf782ac0b2db3fcbab1a) |
-| 2026-12-23 | 6. Test | Required bilingual voice scripts, validated the full lesson directory and tested the simulator hook directly. | Codex (GPT-6) | Unreported | Catch incomplete lessons and timer regressions before release. | [49b9693](https://github.com/Pranav-Programmer/firsttry/commit/49b9693628a1d52fe1ca3c6a7b498ffe314cf113) |
-| 2026-12-23 | 7. Harden and review | Audited mobile and desktop flows, fixed accessibility issues and updated AGENTS.md. | Codex (GPT-6) | Unreported | Check both languages, keyboard navigation and intermediate feedback states. | [49b9693](https://github.com/Pranav-Programmer/firsttry/commit/49b9693628a1d52fe1ca3c6a7b498ffe314cf113) |
+## 3. Verification record
 
-### Stages 6 and 7 · Test, harden and review
+### Automated checks
 
-These work stages cover Test and Review in the original PRD lifecycle table. Deployment remains pending.
+- `npm run typecheck`, `npm run lint` and `npm run build` passed locally. The original foundation commit preceded the npm scripts.
+- `npm run validate:lessons` checked all four JSON files. A temporary extra file with a missing step ID and voice script returned exit code 1 with both field paths.
+- Vitest covered guided advancement, restart, the two-miss hint threshold, the 12-second timer, cleanup and scam feedback.
+- Playwright ran against the production build in Chromium at 390×844 with touch emulation and 1280×900 on desktop. Both languages covered Guided, Practice and Safety Challenge. Desktop tests used Tab and Enter to reach lesson targets.
+- The [workflow](../.github/workflows/ci.yml) runs on pushes and pull requests. It installs locked dependencies, checks types and lint, validates lessons, runs Vitest, builds the app, installs Chromium and Hindi fonts, then runs Playwright. It has read-only repository permissions.
 
-* Typecheck, ESLint and production build passed. The directory validator checked four files, eight lessons and 31 steps. A temporary extra file missing a step ID and a voice script caused exit code 1 and reported both field paths.
-* All 19 Vitest cases passed. Hook tests exercise guided advancement and restart, the two-miss threshold, the 12-second idle timer, cleanup on unmount and safety feedback.
-* All 38 Playwright cases passed in Chromium at 390×844 with touch emulation and 1280×900 on desktop. Both English and Hindi journeys covered all four apps in Guided, Practice and Safety Challenge modes. Desktop tests used Tab and Enter to verify focus and reachability of lesson targets.
-* Each journey runs axe checks and measures rendered touch targets (48×48 CSS pixels), visible text (18px), foreground contrast (7:1) and horizontal overflow. The audit includes empty search, wrong digits, unsafe actions, completion and saved progress.
-* The empty Blinkit placeholder measured 3.41:1. It now uses the secondary text color. WhatsApp photo artwork no longer duplicates the button name. The KYC message is a labeled group, returning to mode selection restores focus and PIN progress announces counts. Extra digits on a complete keypad no longer produce a blank hint.
-* Automated checks cover browser semantics and simulated speech controls. Physical devices, live screen readers and voice pronunciation remain untested.
+### Review findings and fixes
 
-### Earlier core architecture verification
+| Finding | Change |
+| --- | --- |
+| Blinkit’s empty search placeholder measured 3.41:1. | Applied the secondary text color and checked the empty and populated states against 7:1. |
+| WhatsApp’s photo button announced the image and the button label. | Hid duplicate artwork from assistive technology and checked the accessible name. |
+| Keyboard focus could be lost on a mode change. | Restored focus to the heading and tested keyboard navigation. |
+| PIN symbols gave little spoken feedback. An extra digit could produce an empty hint. | Announce counts, keep only the matched digit count and ignore extra digits on a complete keypad. |
+| A radio button’s inner size excluded its border. The route announcer also matched keypad alerts. | Measure the full 48×48 CSS pixel target and scope alert assertions to the main lesson area. |
 
-* Typecheck, ESLint, lesson validation and production build passed. All 11 Vitest tests passed.
-* All 14 Playwright checks passed in Chrome at 360×740 and 1280×900. After building, run `npm run test:e2e` with Playwright Chromium installed or set `PLAYWRIGHT_CHANNEL=chrome` for local Chrome.
-* Checked guided completion, scam warnings, progress, 48px targets, hints after two misses or 12 idle seconds, and Hindi captions with speech disabled. A mock verified the 0.85 speech rate, language switch, repeat and mute. Device pronunciation was not evaluated.
-* The expanded lessons share Guided and Practice modes. Each module also has a Safety Challenge. All four passed typecheck and lint before their respective pushes. The full browser run covered guided completion and challenge decisions in English at both viewport sizes. Hindi checks covered voice controls and captions on PhonePe.
+The audit also checks visible text at 18px or larger, horizontal overflow, the persistent practice disclaimer and axe accessibility rules. Automated checks cover browser semantics and simulated voice controls. Live screen readers, device pronunciation, physical phones and production hosting still require verification.
 
-The session did not expose a reasoning-effort setting. The levels in section 2 describe intended usage.
+## 4. Engineering decisions
 
----
-
-## 4. Evolution of `AGENTS.md`
-Document key moments where Codex hit an issue and you updated `AGENTS.md` to prevent it from happening again:
-* **v1.0:** Initial setup with Next.js, Tailwind, and senior accessibility rules.
-* **v1.1:** Linked both repo skills so contributors can find the design and pre-commit requirements.
-* **v1.2:** Documented the shared schema entry point and the paired introduction and challenge files.
-* **v1.3:** Added bilingual voice validation, keyboard navigation and accessibility regression rules.
+- PhonePe uses a local QR illustration and a dummy keypad. The ₹5,000 scam prompt never opens a PIN entry screen.
+- YONO SBI uses fictional transactions and a labeled KYC warning so learners can practice refusing an OTP request.
+- Blinkit uses a ₹70 basket and a sample address. WhatsApp uses a bundled illustration and keeps spam reports local.
+- The [agent guidelines](../AGENTS.md) evolved from the original stack and safety rules to include both repo skills, one shared schema, explicit voice scripts and keyboard and accessibility regression checks.
