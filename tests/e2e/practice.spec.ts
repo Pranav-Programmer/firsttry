@@ -17,6 +17,7 @@ for (const [id, { intro, challenge }] of Object.entries(lessons)) {
     await checkLayout(page);
     await page.getByRole("button", { name: "Start" }).click();
     for (const step of intro.steps) {
+      if (step.stepId === "milk") await page.getByRole("searchbox").fill("milk");
       const target = page.getByTestId(step.targetElementId);
       await expect(target).toHaveAttribute("data-target-id", step.targetElementId);
       await expect(page.locator("[data-spotlight]")).toHaveAttribute("data-spotlight", step.targetElementId);

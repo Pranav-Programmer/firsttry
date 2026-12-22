@@ -4,38 +4,198 @@
     "module": "blinkit",
     "mode": "guided",
     "title": {
-      "en": "Order groceries",
-      "hi": "किराना मँगाएँ"
+      "en": "Order milk and bread",
+      "hi": "दूध और ब्रेड मँगाएँ"
     },
     "steps": [
       {
-        "stepId": "add-milk",
+        "stepId": "search",
         "screen": {
-          "en": "Milk · 500 ml · ₹30",
-          "hi": "दूध · 500 मिली · ₹30"
+          "en": "Delivery in 10 minutes",
+          "hi": "10 मिनट में डिलीवरी"
         },
-        "targetElementId": "add-milk",
+        "targetElementId": "search",
         "instruction": {
-          "en": "Add one packet of milk to your cart.",
-          "hi": "कार्ट में दूध का एक पैकेट डालें।"
+          "en": "Search for milk.",
+          "hi": "दूध खोजें।"
         },
         "hint": {
-          "en": "Tap Add milk.",
-          "hi": "दूध जोड़ें दबाएँ।"
+          "en": "Tap the search bar.",
+          "hi": "खोज पट्टी दबाएँ।"
         },
         "choices": [
           {
-            "id": "add-milk",
+            "id": "search",
+            "label": {
+              "en": "Search groceries",
+              "hi": "किराना खोजें"
+            }
+          },
+          {
+            "id": "other-search",
+            "label": {
+              "en": "Offers",
+              "hi": "ऑफ़र"
+            }
+          }
+        ]
+      },
+      {
+        "stepId": "milk",
+        "screen": {
+          "en": "Search groceries",
+          "hi": "किराना खोजें"
+        },
+        "targetElementId": "milk",
+        "instruction": {
+          "en": "Type milk or choose Milk, then add a packet.",
+          "hi": "दूध लिखें या दूध चुनें और एक पैकेट जोड़ें।"
+        },
+        "hint": {
+          "en": "Choose Milk, then tap Add milk.",
+          "hi": "दूध चुनकर दूध जोड़ें दबाएँ।"
+        },
+        "choices": [
+          {
+            "id": "milk",
             "label": {
               "en": "Add milk",
               "hi": "दूध जोड़ें"
             }
           },
           {
-            "id": "other-add-milk",
+            "id": "other-milk",
+            "label": {
+              "en": "Add curd",
+              "hi": "दही जोड़ें"
+            }
+          }
+        ]
+      },
+      {
+        "stepId": "bread",
+        "screen": {
+          "en": "Frequently bought together",
+          "hi": "अक्सर साथ खरीदे जाते हैं"
+        },
+        "targetElementId": "bread",
+        "instruction": {
+          "en": "Add brown bread.",
+          "hi": "ब्राउन ब्रेड जोड़ें।"
+        },
+        "hint": {
+          "en": "Tap Add bread.",
+          "hi": "ब्रेड जोड़ें दबाएँ।"
+        },
+        "choices": [
+          {
+            "id": "bread",
             "label": {
               "en": "Add bread",
               "hi": "ब्रेड जोड़ें"
+            }
+          },
+          {
+            "id": "other-bread",
+            "label": {
+              "en": "Add eggs",
+              "hi": "अंडे जोड़ें"
+            }
+          }
+        ]
+      },
+      {
+        "stepId": "cart",
+        "screen": {
+          "en": "Your basket",
+          "hi": "आपकी टोकरी"
+        },
+        "targetElementId": "cart",
+        "instruction": {
+          "en": "Open the cart to review both items.",
+          "hi": "दोनों सामान देखने के लिए कार्ट खोलें।"
+        },
+        "hint": {
+          "en": "Tap View cart.",
+          "hi": "कार्ट देखें दबाएँ।"
+        },
+        "choices": [
+          {
+            "id": "other-cart",
+            "label": {
+              "en": "Shop more",
+              "hi": "और खरीदें"
+            }
+          },
+          {
+            "id": "cart",
+            "label": {
+              "en": "View cart · ₹70",
+              "hi": "कार्ट देखें · ₹70"
+            }
+          }
+        ]
+      },
+      {
+        "stepId": "address",
+        "screen": {
+          "en": "Delivery address",
+          "hi": "डिलीवरी पता"
+        },
+        "targetElementId": "address",
+        "instruction": {
+          "en": "Verify the sample address is Flat 12.",
+          "hi": "नमूना पता फ़्लैट 12 जाँचें।"
+        },
+        "hint": {
+          "en": "Tap Deliver here.",
+          "hi": "यहाँ भेजें दबाएँ।"
+        },
+        "choices": [
+          {
+            "id": "address",
+            "label": {
+              "en": "Deliver here",
+              "hi": "यहाँ भेजें"
+            }
+          },
+          {
+            "id": "other-address",
+            "label": {
+              "en": "Change address",
+              "hi": "पता बदलें"
+            }
+          }
+        ]
+      },
+      {
+        "stepId": "cash",
+        "screen": {
+          "en": "Payment method",
+          "hi": "भुगतान तरीका"
+        },
+        "targetElementId": "cash",
+        "instruction": {
+          "en": "Choose to pay when the order arrives.",
+          "hi": "सामान मिलने पर भुगतान चुनें।"
+        },
+        "hint": {
+          "en": "Tap Cash on Delivery.",
+          "hi": "नकद भुगतान दबाएँ।"
+        },
+        "choices": [
+          {
+            "id": "other-cash",
+            "label": {
+              "en": "UPI",
+              "hi": "यूपीआई"
+            }
+          },
+          {
+            "id": "cash",
+            "label": {
+              "en": "Cash on Delivery",
+              "hi": "नकद भुगतान"
             }
           }
         ]
@@ -43,39 +203,39 @@
       {
         "stepId": "order",
         "screen": {
-          "en": "Your cart · Milk · ₹30",
-          "hi": "आपका कार्ट · दूध · ₹30"
+          "en": "Review order",
+          "hi": "ऑर्डर जाँचें"
         },
         "targetElementId": "order",
         "instruction": {
-          "en": "Place a practice order with cash on delivery.",
-          "hi": "सामान मिलने पर नकद भुगतान चुनें।"
+          "en": "Check ₹70 and place your practice order.",
+          "hi": "₹70 जाँचकर अभ्यास ऑर्डर दें।"
         },
         "hint": {
-          "en": "Tap Order with cash on delivery.",
-          "hi": "नकद भुगतान पर ऑर्डर करें दबाएँ।"
+          "en": "Tap Place order.",
+          "hi": "ऑर्डर दें दबाएँ।"
         },
         "choices": [
           {
             "id": "other-order",
             "label": {
-              "en": "Pay online",
-              "hi": "ऑनलाइन भुगतान करें"
+              "en": "Edit cart",
+              "hi": "कार्ट बदलें"
             }
           },
           {
             "id": "order",
             "label": {
-              "en": "Order with cash on delivery",
-              "hi": "नकद भुगतान पर ऑर्डर करें"
+              "en": "Place order",
+              "hi": "ऑर्डर दें"
             }
           }
         ]
       }
     ],
     "completion": {
-      "en": "Your practice order is complete. Nothing will be delivered.",
-      "hi": "अभ्यास पूरा हुआ। कोई सामान नहीं आएगा।"
+      "en": "Practice order placed · 10 min · ₹70 cash on delivery. No real delivery.",
+      "hi": "अभ्यास ऑर्डर पूरा · 10 मिनट · ₹70 नकद। असली डिलीवरी नहीं होगी।"
     }
   },
   {

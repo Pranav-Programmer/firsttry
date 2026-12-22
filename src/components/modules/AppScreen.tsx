@@ -1,3 +1,4 @@
+import { Groceries } from "./Groceries";
 import { Banking } from "./Banking";
 import type { ButtonHTMLAttributes, ReactNode } from "react";
 import type { Lesson, ModuleId } from "@/lib/lessonSchema";
@@ -60,5 +61,6 @@ export function AppScreen({ module, step, hi, tap, buttonProps }: Props) {
   const props = { id: step.stepId, hi, actions };
   if (module === "phonepe") return <PhonePe {...props} />;
   if (module === "sbi") return <Banking {...props} />;
+  if (module === "blinkit") return <Groceries {...props} />;
   return actions;
 }

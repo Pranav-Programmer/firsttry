@@ -52,3 +52,9 @@
     cursor: pointer;
   }
 }
+
+
+[data-simulator="blinkit"] [data-spotlight] {
+  --action: #14532d;
+  --on-action: #ffffff;
+}
