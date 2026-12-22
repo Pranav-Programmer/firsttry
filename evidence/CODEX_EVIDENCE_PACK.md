@@ -41,8 +41,7 @@ Each short hash links to its full revision. Dates use the Git commit timezone.
 | 2026-12-23 | [`50a0be0`](https://github.com/Pranav-Programmer/firsttry/commit/50a0be0a215e2636eaca36ce4834ef27a8431575) | docs(evidence): record four simulator commits and verification notes |
 | 2026-12-23 | [`49b9693`](https://github.com/Pranav-Programmer/firsttry/commit/49b9693628a1d52fe1ca3c6a7b498ffe314cf113) | test(stages-6-7): validate lessons and harden bilingual simulator accessibility |
 | 2026-12-23 | [`1d6e43e`](https://github.com/Pranav-Programmer/firsttry/commit/1d6e43e821e07fcc4974bd4bd462b3c73428d416) | docs(evidence): record stages 6 and 7 tests and accessibility review |
-
-The [Stage 8 workflow history](https://github.com/Pranav-Programmer/firsttry/commits/main/.github/workflows/ci.yml) identifies the automation revision.
+| 2026-12-23 | [`f6851de`](https://github.com/Pranav-Programmer/firsttry/commit/f6851de6ecff999c66b082adfc701ea9b0db3845) | chore(stage-8): add GitHub Actions CI, README, and final evidence pack · [CI run](https://github.com/Pranav-Programmer/firsttry/actions/runs/51141028874) |
 
 ## 3. Verification record
 
