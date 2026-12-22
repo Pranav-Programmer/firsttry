@@ -1,0 +1,138 @@
+[
+  {
+    "id": "phonepe-intro",
+    "module": "phonepe",
+    "mode": "guided",
+    "title": {
+      "en": "Pay at a shop",
+      "hi": "दुकान पर भुगतान करें"
+    },
+    "steps": [
+      {
+        "stepId": "scan-qr",
+        "screen": {
+          "en": "Sharma Store · ₹150",
+          "hi": "शर्मा स्टोर · ₹150"
+        },
+        "targetElementId": "scan-qr",
+        "instruction": {
+          "en": "Scan the shop’s QR code.",
+          "hi": "दुकान का क्यूआर कोड स्कैन करें।"
+        },
+        "hint": {
+          "en": "Tap Scan QR to open the practice scanner.",
+          "hi": "अभ्यास के लिए स्कैन करें दबाएँ।"
+        },
+        "choices": [
+          {
+            "id": "scan-qr",
+            "label": {
+              "en": "Scan QR",
+              "hi": "स्कैन करें"
+            }
+          },
+          {
+            "id": "other-scan-qr",
+            "label": {
+              "en": "Check balance",
+              "hi": "बैलेंस देखें"
+            }
+          }
+        ]
+      },
+      {
+        "stepId": "confirm-payment",
+        "screen": {
+          "en": "Sharma Store · ₹150",
+          "hi": "शर्मा स्टोर · ₹150"
+        },
+        "targetElementId": "confirm-payment",
+        "instruction": {
+          "en": "Check the name and amount, then pay ₹150.",
+          "hi": "नाम और रकम जाँचें, फिर ₹150 का भुगतान करें।"
+        },
+        "hint": {
+          "en": "Tap Pay ₹150. This is only practice.",
+          "hi": "₹150 दें दबाएँ। यह केवल अभ्यास है।"
+        },
+        "choices": [
+          {
+            "id": "other-confirm-payment",
+            "label": {
+              "en": "Change amount",
+              "hi": "रकम बदलें"
+            }
+          },
+          {
+            "id": "confirm-payment",
+            "label": {
+              "en": "Pay ₹150",
+              "hi": "₹150 दें"
+            }
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "en": "You practiced paying ₹150. No money was sent.",
+      "hi": "आपने ₹150 का भुगतान करना सीखा। कोई पैसा नहीं भेजा गया।"
+    }
+  },
+  {
+    "id": "phonepe-safety",
+    "module": "phonepe",
+    "mode": "safety",
+    "title": {
+      "en": "Safety challenge",
+      "hi": "सुरक्षा की चुनौती"
+    },
+    "steps": [
+      {
+        "stepId": "decline",
+        "screen": {
+          "en": "Ramesh requests ₹2,000. “Enter your PIN to receive a prize.”",
+          "hi": "रमेश ने ₹2,000 माँगे हैं। “इनाम पाने के लिए पिन डालें।”"
+        },
+        "targetElementId": "decline",
+        "instruction": {
+          "en": "What should you do with this request?",
+          "hi": "आप इस अनुरोध का क्या करेंगे?"
+        },
+        "hint": {
+          "en": "Read who is asking for money.",
+          "hi": "देखें कौन पैसे माँग रहा है।"
+        },
+        "choices": [
+          {
+            "id": "other-decline",
+            "label": {
+              "en": "Enter PIN",
+              "hi": "पिन डालें"
+            }
+          },
+          {
+            "id": "decline",
+            "label": {
+              "en": "Decline",
+              "hi": "मना करें"
+            }
+          }
+        ],
+        "scamAlert": {
+          "warning": {
+            "en": "A PIN authorizes a payment. Decline this request.",
+            "hi": "पिन से पैसे जाते हैं। इस अनुरोध को मना करें।"
+          },
+          "success": {
+            "en": "You declined the request. You never need a UPI PIN to receive money.",
+            "hi": "आपने मना कर दिया। पैसे पाने के लिए यूपीआई पिन की ज़रूरत नहीं होती।"
+          }
+        }
+      }
+    ],
+    "completion": {
+      "en": "You declined the request. You never need a UPI PIN to receive money.",
+      "hi": "आपने मना कर दिया। पैसे पाने के लिए यूपीआई पिन की ज़रूरत नहीं होती।"
+    }
+  }
+]

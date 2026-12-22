@@ -57,8 +57,27 @@ Always run the relevant checks before finishing a task:
 
 ## 7. Changelog of Agent Rules
 * **v1.0 (Day 1):** Initial contract established for Next.js, Tailwind, Zod lesson schemas, and senior accessibility standards.
+* **v1.2:** Define lesson types and validation in `src/lib/lessonSchema.ts`. Import the shared schema through `src/lib/schemas/lesson.ts` when loading JSON. Each module file pairs a guided lesson (also used for practice) with a safety challenge.
 
 ## Repo Skills
 
 * [human-ui-design](.agents/skills/human-ui-design/SKILL.md) governs hub and simulator design, mobile navigation and accessibility.
 * [clean-nextjs-code](.agents/skills/clean-nextjs-code/SKILL.md) governs App Router code, lesson validation and mandatory pre-commit checks.
+
+<!-- BEGIN:nextjs-agent-rules -->
+
+## This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+
+<!-- END:nextjs-agent-rules -->
+
+<!-- BEGIN:nextjs-agent-upgrade -->
+
+## Next.js upgrade reminders
+
+Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
+
+<!-- END:nextjs-agent-upgrade -->

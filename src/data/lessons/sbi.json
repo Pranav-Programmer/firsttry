@@ -1,0 +1,138 @@
+[
+  {
+    "id": "sbi-intro",
+    "module": "sbi",
+    "mode": "guided",
+    "title": {
+      "en": "Check your balance",
+      "hi": "बैलेंस देखें"
+    },
+    "steps": [
+      {
+        "stepId": "accounts",
+        "screen": {
+          "en": "Banking services",
+          "hi": "बैंक की सेवाएँ"
+        },
+        "targetElementId": "accounts",
+        "instruction": {
+          "en": "Open your accounts to check your balance.",
+          "hi": "बैलेंस देखने के लिए अपने खाते खोलें।"
+        },
+        "hint": {
+          "en": "Tap Accounts to find your savings account.",
+          "hi": "बचत खाते के लिए खाते दबाएँ।"
+        },
+        "choices": [
+          {
+            "id": "other-accounts",
+            "label": {
+              "en": "Loans",
+              "hi": "ऋण"
+            }
+          },
+          {
+            "id": "accounts",
+            "label": {
+              "en": "Accounts",
+              "hi": "खाते"
+            }
+          }
+        ]
+      },
+      {
+        "stepId": "balance",
+        "screen": {
+          "en": "Savings account ••1234",
+          "hi": "बचत खाता ••1234"
+        },
+        "targetElementId": "balance",
+        "instruction": {
+          "en": "Show the money in your savings account.",
+          "hi": "अपने बचत खाते की रकम देखें।"
+        },
+        "hint": {
+          "en": "Tap View balance.",
+          "hi": "बैलेंस देखें दबाएँ।"
+        },
+        "choices": [
+          {
+            "id": "balance",
+            "label": {
+              "en": "View balance",
+              "hi": "बैलेंस देखें"
+            }
+          },
+          {
+            "id": "other-balance",
+            "label": {
+              "en": "Transactions",
+              "hi": "लेनदेन"
+            }
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "en": "Your practice balance is ₹45,200. No bank was contacted.",
+      "hi": "अभ्यास खाते में ₹45,200 हैं। किसी बैंक से संपर्क नहीं किया गया।"
+    }
+  },
+  {
+    "id": "sbi-safety",
+    "module": "sbi",
+    "mode": "safety",
+    "title": {
+      "en": "Safety challenge",
+      "hi": "सुरक्षा की चुनौती"
+    },
+    "steps": [
+      {
+        "stepId": "ignore-call",
+        "screen": {
+          "en": "Caller: “Your account is blocked. Tell me your OTP.”",
+          "hi": "फ़ोन पर कोई कहता है, “खाता बंद है। अपना ओटीपी बताइए।”"
+        },
+        "targetElementId": "ignore-call",
+        "instruction": {
+          "en": "How will you respond?",
+          "hi": "आप क्या करेंगे?"
+        },
+        "hint": {
+          "en": "Your OTP is private.",
+          "hi": "ओटीपी गुप्त रखें।"
+        },
+        "choices": [
+          {
+            "id": "ignore-call",
+            "label": {
+              "en": "End call",
+              "hi": "फ़ोन काटें"
+            }
+          },
+          {
+            "id": "other-ignore-call",
+            "label": {
+              "en": "Share OTP",
+              "hi": "ओटीपी बताएँ"
+            }
+          }
+        ],
+        "scamAlert": {
+          "warning": {
+            "en": "Keep the OTP private, even if someone claims to be from the bank. End the call.",
+            "hi": "बैंक के नाम पर भी ओटीपी न बताएँ। फ़ोन काटें।"
+          },
+          "success": {
+            "en": "You kept your OTP private. Never share it with a caller.",
+            "hi": "आपने ओटीपी गुप्त रखा। फ़ोन पर कभी ओटीपी न बताएँ।"
+          }
+        }
+      }
+    ],
+    "completion": {
+      "en": "You kept your OTP private. Never share it with a caller.",
+      "hi": "आपने ओटीपी गुप्त रखा। फ़ोन पर कभी ओटीपी न बताएँ।"
+    }
+  }
+]

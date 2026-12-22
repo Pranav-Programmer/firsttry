@@ -1,0 +1,138 @@
+[
+  {
+    "id": "blinkit-intro",
+    "module": "blinkit",
+    "mode": "guided",
+    "title": {
+      "en": "Order groceries",
+      "hi": "किराना मँगाएँ"
+    },
+    "steps": [
+      {
+        "stepId": "add-milk",
+        "screen": {
+          "en": "Milk · 500 ml · ₹30",
+          "hi": "दूध · 500 मिली · ₹30"
+        },
+        "targetElementId": "add-milk",
+        "instruction": {
+          "en": "Add one packet of milk to your cart.",
+          "hi": "कार्ट में दूध का एक पैकेट डालें।"
+        },
+        "hint": {
+          "en": "Tap Add milk.",
+          "hi": "दूध जोड़ें दबाएँ।"
+        },
+        "choices": [
+          {
+            "id": "add-milk",
+            "label": {
+              "en": "Add milk",
+              "hi": "दूध जोड़ें"
+            }
+          },
+          {
+            "id": "other-add-milk",
+            "label": {
+              "en": "Add bread",
+              "hi": "ब्रेड जोड़ें"
+            }
+          }
+        ]
+      },
+      {
+        "stepId": "order",
+        "screen": {
+          "en": "Your cart · Milk · ₹30",
+          "hi": "आपका कार्ट · दूध · ₹30"
+        },
+        "targetElementId": "order",
+        "instruction": {
+          "en": "Place a practice order with cash on delivery.",
+          "hi": "सामान मिलने पर नकद भुगतान चुनें।"
+        },
+        "hint": {
+          "en": "Tap Order with cash on delivery.",
+          "hi": "नकद भुगतान पर ऑर्डर करें दबाएँ।"
+        },
+        "choices": [
+          {
+            "id": "other-order",
+            "label": {
+              "en": "Pay online",
+              "hi": "ऑनलाइन भुगतान करें"
+            }
+          },
+          {
+            "id": "order",
+            "label": {
+              "en": "Order with cash on delivery",
+              "hi": "नकद भुगतान पर ऑर्डर करें"
+            }
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "en": "Your practice order is complete. Nothing will be delivered.",
+      "hi": "अभ्यास पूरा हुआ। कोई सामान नहीं आएगा।"
+    }
+  },
+  {
+    "id": "blinkit-safety",
+    "module": "blinkit",
+    "mode": "safety",
+    "title": {
+      "en": "Safety challenge",
+      "hi": "सुरक्षा की चुनौती"
+    },
+    "steps": [
+      {
+        "stepId": "support",
+        "screen": {
+          "en": "Text: “Order delayed. Pay ₹5 through this link.”",
+          "hi": "संदेश आया, “ऑर्डर लेट है। इस लिंक से ₹5 दें।”"
+        },
+        "targetElementId": "support",
+        "instruction": {
+          "en": "How can you check the order safely?",
+          "hi": "ऑर्डर को सुरक्षित तरीके से कैसे जाँचेंगे?"
+        },
+        "hint": {
+          "en": "Use the shopping app.",
+          "hi": "खरीदारी वाला ऐप खोलें।"
+        },
+        "choices": [
+          {
+            "id": "other-support",
+            "label": {
+              "en": "Open link",
+              "hi": "लिंक खोलें"
+            }
+          },
+          {
+            "id": "support",
+            "label": {
+              "en": "Check in the app",
+              "hi": "ऐप में देखें"
+            }
+          }
+        ],
+        "scamAlert": {
+          "warning": {
+            "en": "Avoid unexpected payment links. Check your order in the app.",
+            "hi": "अनजान भुगतान लिंक न खोलें। ऐप में ऑर्डर देखें।"
+          },
+          "success": {
+            "en": "You avoided the link. Check unexpected charges inside the app.",
+            "hi": "आपने लिंक नहीं खोला। अचानक माँगे गए शुल्क को ऐप में जाँचें।"
+          }
+        }
+      }
+    ],
+    "completion": {
+      "en": "You avoided the link. Check unexpected charges inside the app.",
+      "hi": "आपने लिंक नहीं खोला। अचानक माँगे गए शुल्क को ऐप में जाँचें।"
+    }
+  }
+]

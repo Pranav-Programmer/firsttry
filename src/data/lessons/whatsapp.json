@@ -1,0 +1,138 @@
+[
+  {
+    "id": "whatsapp-intro",
+    "module": "whatsapp",
+    "mode": "guided",
+    "title": {
+      "en": "Share a photo",
+      "hi": "फ़ोटो भेजें"
+    },
+    "steps": [
+      {
+        "stepId": "family-chat",
+        "screen": {
+          "en": "Chats",
+          "hi": "चैट"
+        },
+        "targetElementId": "family-chat",
+        "instruction": {
+          "en": "Open Rohan’s chat to share a photo.",
+          "hi": "फ़ोटो भेजने के लिए रोहन की चैट खोलें।"
+        },
+        "hint": {
+          "en": "Tap Rohan in the chat list.",
+          "hi": "सूची में रोहन दबाएँ।"
+        },
+        "choices": [
+          {
+            "id": "other-family-chat",
+            "label": {
+              "en": "Neighbours",
+              "hi": "पड़ोसी"
+            }
+          },
+          {
+            "id": "family-chat",
+            "label": {
+              "en": "Rohan",
+              "hi": "रोहन"
+            }
+          }
+        ]
+      },
+      {
+        "stepId": "send-photo",
+        "screen": {
+          "en": "Rohan · Family photo selected",
+          "hi": "रोहन · परिवार की फ़ोटो चुनी गई"
+        },
+        "targetElementId": "send-photo",
+        "instruction": {
+          "en": "Send the selected family photo to Rohan.",
+          "hi": "चुनी गई फ़ोटो रोहन को भेजें।"
+        },
+        "hint": {
+          "en": "Tap Send photo.",
+          "hi": "फ़ोटो भेजें दबाएँ।"
+        },
+        "choices": [
+          {
+            "id": "send-photo",
+            "label": {
+              "en": "Send photo",
+              "hi": "फ़ोटो भेजें"
+            }
+          },
+          {
+            "id": "other-send-photo",
+            "label": {
+              "en": "Choose another",
+              "hi": "दूसरी चुनें"
+            }
+          }
+        ]
+      }
+    ],
+    "completion": {
+      "en": "You practiced sharing a photo with Rohan. No message was sent.",
+      "hi": "आपने रोहन को फ़ोटो भेजना सीखा। कोई संदेश नहीं भेजा गया।"
+    }
+  },
+  {
+    "id": "whatsapp-safety",
+    "module": "whatsapp",
+    "mode": "safety",
+    "title": {
+      "en": "Safety challenge",
+      "hi": "सुरक्षा की चुनौती"
+    },
+    "steps": [
+      {
+        "stepId": "block",
+        "screen": {
+          "en": "Unknown sender: “You won ₹10 lakh. Tap here to claim.”",
+          "hi": "अनजान नंबर से संदेश आया, “आपने ₹10 लाख जीते। यहाँ दबाएँ।”"
+        },
+        "targetElementId": "block",
+        "instruction": {
+          "en": "What will you do with this message?",
+          "hi": "इस संदेश का क्या करेंगे?"
+        },
+        "hint": {
+          "en": "Avoid unknown links.",
+          "hi": "अनजान लिंक से बचें।"
+        },
+        "choices": [
+          {
+            "id": "block",
+            "label": {
+              "en": "Block and report",
+              "hi": "ब्लॉक और रिपोर्ट करें"
+            }
+          },
+          {
+            "id": "other-block",
+            "label": {
+              "en": "Claim prize",
+              "hi": "इनाम लें"
+            }
+          }
+        ],
+        "scamAlert": {
+          "warning": {
+            "en": "This prize may be a scam. Block and report the sender.",
+            "hi": "यह धोखा हो सकता है। नंबर ब्लॉक और रिपोर्ट करें।"
+          },
+          "success": {
+            "en": "You blocked the sender. Avoid prize links from strangers.",
+            "hi": "आपने नंबर ब्लॉक किया। अनजान लोगों के इनाम वाले लिंक न खोलें।"
+          }
+        }
+      }
+    ],
+    "completion": {
+      "en": "You blocked the sender. Avoid prize links from strangers.",
+      "hi": "आपने नंबर ब्लॉक किया। अनजान लोगों के इनाम वाले लिंक न खोलें।"
+    }
+  }
+]
