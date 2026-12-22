@@ -15,8 +15,8 @@
 | **2. Plan** | Complete | PRD §7 milestone plan, `AGENTS.md`, repo skills and Next.js scaffold |
 | **3. Architect** | Complete | Strict Zod schema, Zustand sessions, local preferences and bilingual speech |
 | **4. Build** | Requested flows complete | Four educational simulators, bilingual lesson data and safety challenges |
-| **5. Test** | In progress | Unit tests and mobile and desktop browser checks for the four module flows |
-| **6. Review** | ⚪ Pending | Codex PR reviews, accessibility & touch-target audit, refactors |
+| **5. Test** | Passed | 19 unit and schema tests, 38 Playwright tests and directory validation |
+| **6. Review** | Automated audit complete | Bilingual UI, keyboard focus, contrast, touch targets and accessible names |
 | **7. Deploy** | ⚪ Pending | Vercel production deployment + mobile PWA verification |
 | **8. Automate** | ⚪ Pending | GitHub Actions CI (lint/typecheck/test/E2E) + JSON lesson validator |
 
@@ -46,8 +46,21 @@ To avoid wasting high reasoning on trivial boilerplate—and to reserve deep rea
 | 2026-12-22 | 4. Build | YONO SBI · MPIN, balance, mini-statement, sign-out and KYC alert | Codex (GPT-6) | Unreported | Fictional transactions and a simulated caller let learners rehearse checking activity without disclosing an OTP. | [c7cbc68](https://github.com/Pranav-Programmer/firsttry/commit/c7cbc6886129e830cd2123710e6253ee88a70dfd) |
 | 2026-12-23 | 4. Build | Blinkit · local search, basket, address check and cash payment | Codex (GPT-6) | Unreported | A fixed ₹70 total and a sample address let learners verify the order without entering personal details. | [9a0112a](https://github.com/Pranav-Programmer/firsttry/commit/9a0112ab330916f82da2d4acc8e932338168f59e) |
 | 2026-12-23 | 4. Build | WhatsApp · family chat, sample photo and spam reporting | Codex (GPT-6) | Unreported | A bundled illustration replaces personal media. The unknown sender and report stay local. | [f01ff1a](https://github.com/Pranav-Programmer/firsttry/commit/f01ff1aab9408c86ec37bf782ac0b2db3fcbab1a) |
+| 2026-12-23 | 6. Test | Required bilingual voice scripts, validated the full lesson directory and tested the simulator hook directly. | Codex (GPT-6) | Unreported | Catch incomplete lessons and timer regressions before release. | [49b9693](https://github.com/Pranav-Programmer/firsttry/commit/49b9693628a1d52fe1ca3c6a7b498ffe314cf113) |
+| 2026-12-23 | 7. Harden and review | Audited mobile and desktop flows, fixed accessibility issues and updated AGENTS.md. | Codex (GPT-6) | Unreported | Check both languages, keyboard navigation and intermediate feedback states. | [49b9693](https://github.com/Pranav-Programmer/firsttry/commit/49b9693628a1d52fe1ca3c6a7b498ffe314cf113) |
 
-### Core architecture verification
+### Stages 6 and 7 · Test, harden and review
+
+These work stages cover Test and Review in the original PRD lifecycle table. Deployment remains pending.
+
+* Typecheck, ESLint and production build passed. The directory validator checked four files, eight lessons and 31 steps. A temporary extra file missing a step ID and a voice script caused exit code 1 and reported both field paths.
+* All 19 Vitest cases passed. Hook tests exercise guided advancement and restart, the two-miss threshold, the 12-second idle timer, cleanup on unmount and safety feedback.
+* All 38 Playwright cases passed in Chromium at 390×844 with touch emulation and 1280×900 on desktop. Both English and Hindi journeys covered all four apps in Guided, Practice and Safety Challenge modes. Desktop tests used Tab and Enter to verify focus and reachability of lesson targets.
+* Each journey runs axe checks and measures rendered touch targets (48×48 CSS pixels), visible text (18px), foreground contrast (7:1) and horizontal overflow. The audit includes empty search, wrong digits, unsafe actions, completion and saved progress.
+* The empty Blinkit placeholder measured 3.41:1. It now uses the secondary text color. WhatsApp photo artwork no longer duplicates the button name. The KYC message is a labeled group, returning to mode selection restores focus and PIN progress announces counts. Extra digits on a complete keypad no longer produce a blank hint.
+* Automated checks cover browser semantics and simulated speech controls. Physical devices, live screen readers and voice pronunciation remain untested.
+
+### Earlier core architecture verification
 
 * Typecheck, ESLint, lesson validation and production build passed. All 11 Vitest tests passed.
 * All 14 Playwright checks passed in Chrome at 360×740 and 1280×900. After building, run `npm run test:e2e` with Playwright Chromium installed or set `PLAYWRIGHT_CHANNEL=chrome` for local Chrome.
@@ -63,3 +76,4 @@ Document key moments where Codex hit an issue and you updated `AGENTS.md` to pre
 * **v1.0:** Initial setup with Next.js, Tailwind, and senior accessibility rules.
 * **v1.1:** Linked both repo skills so contributors can find the design and pre-commit requirements.
 * **v1.2:** Documented the shared schema entry point and the paired introduction and challenge files.
+* **v1.3:** Added bilingual voice validation, keyboard navigation and accessibility regression rules.
