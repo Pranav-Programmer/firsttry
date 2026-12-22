@@ -46,3 +46,9 @@
     outline-offset: 4px;
   }
 }
+
+@layer base {
+  button:enabled {
+    cursor: pointer;
+  }
+}
